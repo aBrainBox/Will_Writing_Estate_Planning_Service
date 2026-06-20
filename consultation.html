@@ -1,0 +1,291 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultation - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .booking-form {
+            background: var(--color-white);
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .form-row {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .form-row { flex-direction: column; gap: 0; }
+            .form-row .form-group { margin-bottom: 1.5rem; }
+        }
+        .form-group {
+            flex: 1;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 8px;
+            outline: none;
+            background: var(--color-light-gray);
+            font-family: inherit;
+        }
+        [data-theme="dark"] .form-group input, [data-theme="dark"] .form-group select, [data-theme="dark"] .form-group textarea {
+            background: var(--color-primary);
+            border-color: rgba(255,255,255,0.1);
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link active">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">Book a Legal Consultation</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Speak directly with an experienced estate planning attorney to discuss your family's unique needs and discover the best protective strategies.</p>
+        </div>
+    </section>
+
+    <!-- 2. Consultation Benefits (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">What to Expect</span>
+            <h2 class="section-title">Benefits of Your Session</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">A comprehensive 45-minute deep dive into your financial landscape.</p>
+            
+            <div class="grid-4 text-left">
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3 class="card-title">Asset Vulnerability Audit</h3>
+                    <p class="card-body">We'll review your current asset structure to identify exposure to creditors, probate, and unnecessary taxation.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3 class="card-title">Document Review</h3>
+                    <p class="card-body">If you have an existing will or trust, we will review it to ensure it complies with current state laws.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-map-signs"></i></div>
+                    <h3 class="card-title">Strategic Roadmap</h3>
+                    <p class="card-body">Receive a clear, actionable legal blueprint detailing exactly which documents you need to achieve your goals.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3 class="card-title">Flat-Fee Quote</h3>
+                    <p class="card-body">Leave the meeting with a transparent, exact price quote for the legal work required. No surprises.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Appointment Process (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Simple Steps</span>
+            <h2 class="section-title">How The Process Works</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">We've made securing your legacy straightforward and stress-free.</p>
+            
+            <div class="grid-4 text-center">
+                <div class="card card-3d-hover" style="align-items: center;">
+                    <div style="font-size: 3rem; font-family: var(--font-heading); color: var(--color-accent); font-weight: bold; margin-bottom: 1rem;">1</div>
+                    <h3 class="card-title">Schedule Request</h3>
+                    <p class="card-body text-center">Fill out the booking form below to request your preferred date and time.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover" style="align-items: center;">
+                    <div style="font-size: 3rem; font-family: var(--font-heading); color: var(--color-accent); font-weight: bold; margin-bottom: 1rem;">2</div>
+                    <h3 class="card-title">Intake Form</h3>
+                    <p class="card-body text-center">Complete a brief, secure online intake form so our attorneys can prepare.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover" style="align-items: center;">
+                    <div style="font-size: 3rem; font-family: var(--font-heading); color: var(--color-accent); font-weight: bold; margin-bottom: 1rem;">3</div>
+                    <h3 class="card-title">The Meeting</h3>
+                    <p class="card-body text-center">Meet virtually or in-person for a 45-minute comprehensive strategy session.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover" style="align-items: center;">
+                    <div style="font-size: 3rem; font-family: var(--font-heading); color: var(--color-accent); font-weight: bold; margin-bottom: 1rem;">4</div>
+                    <h3 class="card-title">Plan Execution</h3>
+                    <p class="card-body text-center">We draft your documents and arrange a formal signing ceremony to legalize them.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Booking Form -->
+    <section class="section-padding" style="background-color: var(--color-white);" id="booking-form">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Take Action</span>
+                <h2 class="section-title">Request Your Appointment</h2>
+            </div>
+            
+            <div class="booking-form mt-4">
+                <form action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Preferred Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Meeting Preference</label>
+                            <select required>
+                                <option>Video Conference (Zoom)</option>
+                                <option>Phone Call</option>
+                                <option>In-Person Office Visit</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-bottom: 1.5rem;">
+                        <label>Briefly describe what you'd like to discuss</label>
+                        <textarea rows="4" placeholder="E.g., I need a living trust to protect my home..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Consultation Request</button>
+                    <p class="text-center mt-3 text-text-light" style="font-size: 0.9rem;">Your information is strictly confidential and protected by attorney-client privilege.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CTA -->
+    <section class="section-padding" style="background: var(--color-primary); color: #fff; text-align: center;">
+        <div class="container reveal-up">
+            <h2 class="hero-title" style="font-size: 2.5rem; margin-bottom: 1rem;">Need Immediate Assistance?</h2>
+            <p style="margin-bottom: 2rem;">If you are facing an emergency or require expedited legal document drafting, please call our office directly.</p>
+            <a href="tel:18001234567" class="btn btn-accent"><i class="fas fa-phone mr-2"></i> Call 1-800-LEGACY-NOW</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+

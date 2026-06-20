@@ -1,0 +1,309 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .newsletter-section {
+            background: var(--gradient-gold);
+            padding: 4rem 2rem;
+            border-radius: 16px;
+            color: var(--color-primary);
+            text-align: center;
+        }
+        .newsletter-section form {
+            display: flex;
+            max-width: 600px;
+            margin: 2rem auto 0;
+            background: #fff;
+            padding: 0.5rem;
+            border-radius: 50px;
+            box-shadow: var(--shadow-sm);
+        }
+        .newsletter-section input {
+            flex: 1;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            outline: none;
+        }
+        .newsletter-section button {
+            border-radius: 50px;
+        }
+        .resource-card {
+            border: 1px solid rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        [data-theme="dark"] .resource-card { border-color: rgba(255,255,255,0.1); }
+        .resource-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link active">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">Legal Resources Library</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Educating our clients with authoritative guides, timely articles, and comprehensive tools to make informed estate planning decisions.</p>
+        </div>
+    </section>
+
+    <!-- 2. Estate Planning Articles (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Latest Insights</span>
+                <h2 class="section-title">Educational Articles</h2>
+            </div>
+            
+            <div class="grid-4 mt-4">
+                <div class="card resource-card" style="padding:0;">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&h=400&q=80" alt="Article" class="resource-img">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <small style="color: var(--color-secondary); font-weight: 600; margin-bottom: 0.5rem; display: block;">TRUSTS</small>
+                        <h3 class="card-title" style="font-size: 1.1rem;">Top 5 Reasons You Need a Living Trust</h3>
+                        <p class="card-body" style="font-size: 0.9rem;">Explore the critical advantages of setting up a revocable living trust over a standard will.</p>
+                        <a href="estate-planning-guide.html" style="color: var(--color-primary); font-weight: 600; font-size: 0.9rem; margin-top: auto;">Read Article <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="card resource-card" style="padding:0;">
+                    <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=600&h=400&q=80" alt="Article" class="resource-img">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <small style="color: var(--color-secondary); font-weight: 600; margin-bottom: 0.5rem; display: block;">PROBATE</small>
+                        <h3 class="card-title" style="font-size: 1.1rem;">Navigating the Probate Maze in 2026</h3>
+                        <p class="card-body" style="font-size: 0.9rem;">A step-by-step breakdown of the probate process and how to avoid common pitfalls.</p>
+                        <a href="estate-planning-guide.html" style="color: var(--color-primary); font-weight: 600; font-size: 0.9rem; margin-top: auto;">Read Article <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="card resource-card" style="padding:0;">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&h=400&q=80" alt="Article" class="resource-img">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <small style="color: var(--color-secondary); font-weight: 600; margin-bottom: 0.5rem; display: block;">FAMILY</small>
+                        <h3 class="card-title" style="font-size: 1.1rem;">Talking to Your Parents About Their Estate</h3>
+                        <p class="card-body" style="font-size: 0.9rem;">Approaching sensitive conversations with aging parents regarding their final wishes.</p>
+                        <a href="estate-planning-guide.html" style="color: var(--color-primary); font-weight: 600; font-size: 0.9rem; margin-top: auto;">Read Article <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+                <div class="card resource-card" style="padding:0;">
+                    <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=600&h=400&q=80" alt="Article" class="resource-img">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <small style="color: var(--color-secondary); font-weight: 600; margin-bottom: 0.5rem; display: block;">TAXES</small>
+                        <h3 class="card-title" style="font-size: 1.1rem;">Recent Changes to Estate Tax Laws</h3>
+                        <p class="card-body" style="font-size: 0.9rem;">How the new legislative tax thresholds impact your high-net-worth estate plan.</p>
+                        <a href="estate-planning-guide.html" style="color: var(--color-primary); font-weight: 600; font-size: 0.9rem; margin-top: auto;">Read Article <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Legal Resources (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Reference Tools</span>
+                <h2 class="section-title">Important Legal Resources</h2>
+            </div>
+            
+            <div class="grid-4 mt-4">
+                <div class="card card-3d-hover" style="align-items: center; text-align: center;">
+                    <div class="card-icon" style="background: var(--color-white); border: 1px solid rgba(0,0,0,0.1);"><i class="fas fa-balance-scale text-primary"></i></div>
+                    <h3 class="card-title">State Probate Laws</h3>
+                    <p class="card-body text-center" style="font-size: 0.9rem;">An interactive directory of probate rules and thresholds by state jurisdiction.</p>
+                    <div class="card-footer w-100" style="width: 100%; border: none;">
+                        <a href="#" class="btn btn-outline" style="width: 100%;">View Directory</a>
+                    </div>
+                </div>
+                <div class="card card-3d-hover" style="align-items: center; text-align: center;">
+                    <div class="card-icon" style="background: var(--color-white); border: 1px solid rgba(0,0,0,0.1);"><i class="fas fa-calculator text-primary"></i></div>
+                    <h3 class="card-title">Estate Tax Calculator</h3>
+                    <p class="card-body text-center" style="font-size: 0.9rem;">Estimate your potential federal and state estate tax liability instantly.</p>
+                    <div class="card-footer w-100" style="width: 100%; border: none;">
+                        <a href="#" class="btn btn-outline" style="width: 100%;">Calculate Tax</a>
+                    </div>
+                </div>
+                <div class="card card-3d-hover" style="align-items: center; text-align: center;">
+                    <div class="card-icon" style="background: var(--color-white); border: 1px solid rgba(0,0,0,0.1);"><i class="fas fa-file-alt text-primary"></i></div>
+                    <h3 class="card-title">Glossary of Terms</h3>
+                    <p class="card-body text-center" style="font-size: 0.9rem;">Confused by legalese? Review our comprehensive dictionary of estate planning terms.</p>
+                    <div class="card-footer w-100" style="width: 100%; border: none;">
+                        <a href="#" class="btn btn-outline" style="width: 100%;">Read Glossary</a>
+                    </div>
+                </div>
+                <div class="card card-3d-hover" style="align-items: center; text-align: center;">
+                    <div class="card-icon" style="background: var(--color-white); border: 1px solid rgba(0,0,0,0.1);"><i class="fas fa-search-dollar text-primary"></i></div>
+                    <h3 class="card-title">Beneficiary Tracker</h3>
+                    <p class="card-body text-center" style="font-size: 0.9rem;">A digital tool to help organize and keep track of designated beneficiaries on accounts.</p>
+                    <div class="card-footer w-100" style="width: 100%; border: none;">
+                        <a href="#" class="btn btn-outline" style="width: 100%;">Access Tool</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Downloadable Guides (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Free Downloads</span>
+                <h2 class="section-title">Comprehensive Guides</h2>
+            </div>
+            
+            <div class="grid-4 mt-4">
+                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
+                    <div style="font-size: 3rem; color: var(--color-secondary); margin-bottom: 1rem;"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="card-title">Estate Planning 101</h3>
+                    <p class="card-body" style="font-size: 0.9rem;">A 20-page introductory PDF guide to understanding the absolute basics of legacy planning.</p>
+                    <div class="card-footer" style="padding:0; border:none; margin-top: auto;">
+                        <a href="#" class="btn btn-primary" style="width: 100%;"><i class="fas fa-download mr-2"></i> Download PDF</a>
+                    </div>
+                </div>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
+                    <div style="font-size: 3rem; color: var(--color-secondary); margin-bottom: 1rem;"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="card-title">The Executor's Manual</h3>
+                    <p class="card-body" style="font-size: 0.9rem;">A crucial checklist and timeline for anyone recently appointed as an executor of an estate.</p>
+                    <div class="card-footer" style="padding:0; border:none; margin-top: auto;">
+                        <a href="#" class="btn btn-primary" style="width: 100%;"><i class="fas fa-download mr-2"></i> Download PDF</a>
+                    </div>
+                </div>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
+                    <div style="font-size: 3rem; color: var(--color-secondary); margin-bottom: 1rem;"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="card-title">Asset Inventory Worksheet</h3>
+                    <p class="card-body" style="font-size: 0.9rem;">A fillable PDF spreadsheet to document all bank accounts, properties, and digital assets.</p>
+                    <div class="card-footer" style="padding:0; border:none; margin-top: auto;">
+                        <a href="#" class="btn btn-primary" style="width: 100%;"><i class="fas fa-download mr-2"></i> Download PDF</a>
+                    </div>
+                </div>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
+                    <div style="font-size: 3rem; color: var(--color-secondary); margin-bottom: 1rem;"><i class="fas fa-file-pdf"></i></div>
+                    <h3 class="card-title">Trust Administration Guide</h3>
+                    <p class="card-body" style="font-size: 0.9rem;">For successor trustees: How to legally manage and distribute trust assets after a death.</p>
+                    <div class="card-footer" style="padding:0; border:none; margin-top: auto;">
+                        <a href="#" class="btn btn-primary" style="width: 100%;"><i class="fas fa-download mr-2"></i> Download PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Newsletter Section -->
+    <section class="section-padding">
+        <div class="container reveal-up">
+            <div class="newsletter-section">
+                <i class="fas fa-envelope-open-text" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                <h2>Stay Legally Informed</h2>
+                <p style="max-width: 600px; margin: 0 auto; font-weight: 500;">Subscribe to our monthly newsletter to receive the latest updates on tax law changes, estate planning strategies, and firm news.</p>
+                <form action="#" method="POST">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.8;">We respect your privacy. No spam, ever.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+

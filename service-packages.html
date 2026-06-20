@@ -1,0 +1,369 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Packages - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            background: var(--color-white);
+            box-shadow: var(--shadow-md);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .comparison-table th, .comparison-table td {
+            padding: 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        [data-theme="dark"] .comparison-table th, [data-theme="dark"] .comparison-table td {
+            border-color: rgba(255,255,255,0.05);
+        }
+        .comparison-table th {
+            background: var(--color-light-gray);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+        [data-theme="dark"] .comparison-table th {
+            background: var(--color-primary);
+            color: #fff;
+        }
+        .comparison-table th:first-child, .comparison-table td:first-child {
+            text-align: left;
+            font-weight: 500;
+        }
+        .comparison-table .check {
+            color: var(--color-secondary);
+            font-size: 1.2rem;
+        }
+        .comparison-table .times {
+            color: var(--color-text-light);
+            opacity: 0.5;
+        }
+        .package-header {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid rgba(0,0,0,0.05);
+        }
+        [data-theme="dark"] .package-header {
+            border-color: rgba(255,255,255,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link active">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">Transparent Legal Packages</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Flat-fee pricing with comprehensive coverage. Select the tier that matches the complexity of your family's assets and goals.</p>
+        </div>
+    </section>
+
+    <!-- 2. Basic Package (4 Cards Layout) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container text-center reveal-up">
+            <div class="package-header">
+                <span class="section-subtitle">Tier 1</span>
+                <h2 class="section-title">The Basic Foundation Package</h2>
+                <p style="max-width: 600px; margin: 0 auto;">Ideal for young singles or families just starting out, providing the essential legal safety net.</p>
+            </div>
+            
+            <div class="grid-4 text-left">
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3 class="card-title">Simple Will</h3>
+                    <p class="card-body">A legally binding document outlining standard asset distribution to primary beneficiaries.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-child"></i></div>
+                    <h3 class="card-title">Guardianship Form</h3>
+                    <p class="card-body">Designate specific trusted individuals to assume guardianship of any minor children.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-briefcase-medical"></i></div>
+                    <h3 class="card-title">Healthcare Proxy</h3>
+                    <p class="card-body">Appoint a trusted individual to make critical medical decisions if you are incapacitated.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover">
+                    <div class="card-icon"><i class="fas fa-money-check-alt"></i></div>
+                    <h3 class="card-title">Financial POA</h3>
+                    <p class="card-body">Establish a Durable Power of Attorney allowing someone to handle your finances.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+            </div>
+            <div style="margin-top: 3rem;">
+                <a href="consultation.html" class="btn btn-primary">Select Basic Package</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Family Package (4 Cards Layout) -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container text-center reveal-up">
+            <div class="package-header">
+                <span class="section-subtitle" style="color: var(--color-accent);">Tier 2 (Most Popular)</span>
+                <h2 class="section-title">The Family Protection Package</h2>
+                <p style="max-width: 600px; margin: 0 auto;">Designed for homeowners and families seeking to avoid the probate process entirely.</p>
+            </div>
+            
+            <div class="grid-4 text-left">
+                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
+                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-home"></i></div>
+                    <h3 class="card-title">Revocable Living Trust</h3>
+                    <p class="card-body">A flexible trust that holds your home and major assets, ensuring they bypass probate upon death.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
+                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-tint"></i></div>
+                    <h3 class="card-title">Pour-Over Will</h3>
+                    <p class="card-body">A specialized will that acts as a safety net, transferring any forgotten assets into your trust automatically.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
+                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-file-signature"></i></div>
+                    <h3 class="card-title">Deed Transfers</h3>
+                    <p class="card-body">Preparation and recording of new deeds transferring your primary residence into the trust.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
+                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-folder-plus"></i></div>
+                    <h3 class="card-title">Full Incapacity Kit</h3>
+                    <p class="card-body">Includes advanced healthcare directives, HIPAA releases, and broad financial powers of attorney.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+            </div>
+            <div style="margin-top: 3rem;">
+                <a href="consultation.html" class="btn btn-accent">Select Family Package</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Premium Legacy Package (4 Cards Layout) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container text-center reveal-up">
+            <div class="package-header">
+                <span class="section-subtitle">Tier 3</span>
+                <h2 class="section-title">The Premium Legacy Package</h2>
+                <p style="max-width: 600px; margin: 0 auto;">For high-net-worth individuals requiring advanced tax mitigation and creditor protection.</p>
+            </div>
+            
+            <div class="grid-4 text-left">
+                <div class="card" style="background: var(--gradient-primary); color: #fff;">
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-landmark"></i></div>
+                    <h3 class="card-title">Advanced Trust Design</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8);">Custom drafting of multiple trust vehicles including A/B trusts, QTIPs, or irrevocable life insurance trusts.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card" style="background: var(--gradient-primary); color: #fff;">
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="card-title">Tax Mitigation Strategy</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8);">Proactive planning to legally reduce or eliminate estate taxes, generation-skipping taxes, and capital gains impacts.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card" style="background: var(--gradient-primary); color: #fff;">
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-building"></i></div>
+                    <h3 class="card-title">Business Succession</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8);">Integration of LLCs, Family Limited Partnerships, and corporate structuring within the estate plan.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+                <div class="card" style="background: var(--gradient-primary); color: #fff;">
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-user-tie"></i></div>
+                    <h3 class="card-title">Annual Maintenance</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8);">Ongoing legal retention to adjust the plan yearly based on tax law changes and asset acquisitions.</p>
+                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                </div>
+            </div>
+            <div style="margin-top: 3rem;">
+                <a href="consultation.html" class="btn btn-outline">Consult For Premium</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Comparison Table -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Side-by-Side</span>
+                <h2 class="section-title">Package Comparison</h2>
+            </div>
+            
+            <div style="overflow-x: auto;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Features included</th>
+                            <th>Basic Package</th>
+                            <th>Family Package</th>
+                            <th>Premium Legacy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Simple Will Drafting</td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Financial Power of Attorney</td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Healthcare Directives</td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Revocable Living Trust</td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Real Estate Deed Transfers</td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td>1 Property Included</td>
+                            <td>Unlimited Properties</td>
+                        </tr>
+                        <tr>
+                            <td>Probate Avoidance Strategy</td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Irrevocable Trust Creation</td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Estate Tax Mitigation</td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Annual Plan Review</td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-times times"></i></td>
+                            <td><i class="fas fa-check check"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="text-center mt-5">
+                <p style="color: var(--color-text-light); margin-bottom: 2rem;">Not sure which package is right for you? Speak with an attorney to clarify your needs.</p>
+                <a href="consultation.html" class="btn btn-primary">Book an Assessment Call</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,314 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .faq-section {
+            max-width: 800px;
+            margin: 0 auto 3rem;
+        }
+        .faq-category-title {
+            color: var(--color-secondary);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid rgba(0,0,0,0.05);
+            padding-bottom: 0.5rem;
+        }
+        [data-theme="dark"] .faq-category-title { border-color: rgba(255,255,255,0.05); }
+        
+        .accordion-item {
+            background: var(--color-white);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        [data-theme="dark"] .accordion-item { border-color: rgba(255,255,255,0.05); }
+        
+        .accordion-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all var(--transition-fast);
+        }
+        .accordion-header:hover {
+            color: var(--color-secondary);
+        }
+        .accordion-icon {
+            transition: transform 0.3s ease;
+            color: var(--color-accent);
+        }
+        .accordion-item.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+        .accordion-item.active .accordion-header {
+            color: var(--color-secondary);
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background: var(--color-light-gray);
+        }
+        [data-theme="dark"] .accordion-content { background: var(--color-primary); }
+        .accordion-body {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--color-text-light);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link active">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">Frequently Asked Questions</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Clear, straightforward answers to the most common questions regarding estate planning, trusts, and our legal processes.</p>
+        </div>
+    </section>
+
+    <!-- Content Area -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container reveal-up">
+            
+            <!-- 2. General FAQ -->
+            <div class="faq-section">
+                <h2 class="faq-category-title"><i class="fas fa-info-circle mr-2"></i> General Estate Planning</h2>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What exactly is an estate plan?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            An estate plan is a comprehensive set of legal documents that prepare for your death or potential incapacitation. It typically includes a Last Will and Testament, Financial Power of Attorney, Advance Healthcare Directive, and often a Living Trust.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Do I need an estate plan if I'm not wealthy?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Absolutely. If you own a home, have minor children, or have specific medical preferences if you become incapacitated, you need a plan. Wealth only dictates the <em>complexity</em> of the plan, not the <em>necessity</em> of one.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        How often should I update my estate documents?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            We recommend a brief review every 3 to 5 years. However, you should update your plan immediately following major life events such as marriage, divorce, the birth of a child, the death of a beneficiary, or a significant change in your financial situation.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Will Planning FAQ -->
+            <div class="faq-section">
+                <h2 class="faq-category-title"><i class="fas fa-file-signature mr-2"></i> Will & Testament</h2>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What happens if I die without a will?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Dying without a will is called dying "intestate." Your state's laws will determine how your assets are distributed, which usually means they go to your spouse and children. It also means the court will decide who becomes the guardian of your minor children.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Can I write my own will?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            While holographic (handwritten) or DIY online wills are legal in some states, they are highly prone to errors, ambiguity, and legal challenges in probate court. A minor mistake in phrasing or witnessing can render the document invalid.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Trust Planning FAQ -->
+            <div class="faq-section">
+                <h2 class="faq-category-title"><i class="fas fa-shield-alt mr-2"></i> Trust Planning</h2>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What is the main difference between a Will and a Living Trust?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            A Will requires the public, time-consuming probate process to validate and distribute assets. A Revocable Living Trust entirely bypasses probate, allowing assets to transfer privately and immediately to beneficiaries upon your death.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Does a Living Trust protect my assets from creditors?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            No. A <em>Revocable</em> Living Trust does not provide creditor protection because you retain full control over the assets during your lifetime. To shield assets from creditors, you would need an properly structured <em>Irrevocable</em> Trust.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Consultation FAQ -->
+            <div class="faq-section">
+                <h2 class="faq-category-title"><i class="fas fa-calendar-check mr-2"></i> Our Consultation Process</h2>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        How long does the initial consultation take?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            The initial strategy session typically lasts 45 to 60 minutes. We ensure we have enough time to thoroughly understand your family dynamics, assets, and goals before recommending a legal structure.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What should I prepare before the meeting?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Once you book, we will send you a secure online intake form. Please complete it as thoroughly as possible. It asks for basic financial approximations, real estate addresses, and contact info for potential beneficiaries or executors.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <h3 class="mb-3">Still have questions?</h3>
+                <a href="contact.html" class="btn btn-primary">Contact Our Team</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+

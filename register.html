@@ -1,0 +1,212 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .split-layout {
+            display: flex;
+            min-height: 100vh;
+        }
+        .split-left {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            background-color: var(--color-light-gray);
+        }
+        .split-right {
+            flex: 1;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1200&q=80') center/cover;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem;
+            color: #fff;
+            text-align: center;
+        }
+        .auth-card {
+            background: var(--color-white);
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            width: 100%;
+            max-width: 500px;
+        }
+        .auth-logo {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            justify-content: center;
+        }
+        .form-row {
+            display: flex;
+            gap: 1rem;
+        }
+        .form-row .form-group {
+            flex: 1;
+        }
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--color-text-dark);
+            font-size: 0.9rem;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 8px;
+            outline: none;
+            transition: all var(--transition-fast);
+            background: var(--color-white);
+            color: var(--color-text-dark);
+        }
+        .form-group input:focus {
+            border-color: var(--color-secondary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        .password-strength {
+            height: 4px;
+            background: #eee;
+            border-radius: 2px;
+            margin-top: 0.5rem;
+            overflow: hidden;
+        }
+        .password-strength div {
+            height: 100%;
+            width: 0%;
+            background: var(--color-secondary);
+            transition: width var(--transition-fast);
+        }
+        .auth-btn {
+            width: 100%;
+            margin-top: 1rem;
+        }
+        .auth-links {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .auth-links a {
+            color: var(--color-secondary);
+            font-weight: 500;
+        }
+        .back-home {
+            position: absolute;
+            top: 2rem;
+            left: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--color-text-dark);
+            font-weight: 500;
+            transition: all var(--transition-normal);
+        }
+        .back-home:hover {
+            color: var(--color-secondary);
+            transform: translateX(-5px);
+        }
+        .benefits-area ul {
+            text-align: left;
+            margin-top: 2rem;
+        }
+        .benefits-area li {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            color: rgba(255,255,255,0.9);
+        }
+        .benefits-area i {
+            color: var(--color-accent);
+        }
+        
+        [data-theme="dark"] .split-left { background-color: var(--color-primary); }
+        [data-theme="dark"] .auth-card { background: var(--color-light-gray); }
+        [data-theme="dark"] .form-group input { border-color: rgba(255,255,255,0.1); }
+        
+        @media (max-width: 900px) {
+            .split-layout { flex-direction: column-reverse; }
+            .split-right { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="split-layout">
+        <div class="split-left relative reveal-left active">
+            <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i> Back to Home</a>
+            
+            <div class="auth-card">
+                <div class="auth-logo">
+                    <i class="fas fa-balance-scale"></i> Legacy
+                </div>
+                <h2 class="text-center mb-2">Create Your Account</h2>
+                <p class="text-center mb-4 text-text-light">Begin your secure estate planning journey today.</p>
+                
+                <form action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name</label>
+                            <input type="text" id="fname" placeholder="John" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name</label>
+                            <input type="text" id="lname" placeholder="Doe" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required oninput="document.getElementById('pwd-bar').style.width = this.value.length > 5 ? '100%' : (this.value.length * 15 + '%')">
+                        <div class="password-strength"><div id="pwd-bar"></div></div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary auth-btn">Register Account</button>
+                    
+                    <div class="auth-links">
+                        Already have an account? <a href="login.html">Log In</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <div class="split-right reveal-right active">
+            <div class="trust-message">
+                <h2>Why Register With Us?</h2>
+                <div class="benefits-area">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Secure, encrypted document storage</li>
+                        <li><i class="fas fa-check-circle"></i> Free initial legal consultation</li>
+                        <li><i class="fas fa-check-circle"></i> Access to premium planning guides</li>
+                        <li><i class="fas fa-check-circle"></i> Manage beneficiaries effortlessly</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+

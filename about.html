@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+
+        .mission-vision-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .mv-card {
+            background: var(--color-light-gray);
+            padding: 2.5rem 1.5rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--color-secondary);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+        }
+
+        [data-theme="dark"] .mv-card {
+            background: var(--color-primary);
+        }
+
+        .ai-icon {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin: 0 auto;
+            mix-blend-mode: multiply;
+        }
+
+        [data-theme="dark"] .ai-icon {
+            mix-blend-mode: normal;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            padding: 10px;
+            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+        }
+
+        @media (max-width: 1024px) {
+            .mission-vision-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 768px) {
+            .mission-vision-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down"
+                            style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Inner Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">About Legacy Estate Planning</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Dedicated to protecting your family's
+                future through meticulous legal strategy and compassionate counsel.</p>
+        </div>
+    </section>
+
+    <!-- 1. Company Story -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="grid-4" style="grid-template-columns: 1fr 1fr; align-items: center;">
+                <div class="reveal-left">
+                    <span class="section-subtitle">Our Heritage</span>
+                    <h2 class="section-title">A Legacy of Trust & Integrity</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 1rem;">Founded in 2005, Legacy Estate Planning was born
+                        out of a profound realization: too many families were losing their hard-earned wealth and
+                        fracturing their relationships due to inadequate legal preparation.</p>
+                    <p>Our founder, deeply moved by the legal struggles families face during probate, assembled a team
+                        of top-tier attorneys dedicated exclusively to estate and trust law. Over the past two decades,
+                        we have evolved from a small boutique firm into a nationally recognized authority on wealth
+                        preservation, helping over 5,000 families secure their legacies.</p>
+                </div>
+                <div class="reveal-right">
+                    <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=800&q=80"
+                        alt="Our Team Meeting" style="border-radius: 16px; box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Mission & Vision -->
+    <section class="section-padding">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Core Purpose</span>
+                <h2 class="section-title">Driving Forward with Purpose</h2>
+            </div>
+
+            <div class="mission-vision-grid">
+                <div class="mv-card card-3d-hover" style="background: var(--glass-bg); backdrop-filter: var(--glass-blur); border: var(--glass-border); border-left: 5px solid var(--color-secondary); border-radius: 8px; box-shadow: var(--shadow-md); text-align: center; height: 100%;">
+                    <div style="margin-bottom: 1.5rem; transform: translateZ(40px); transition: transform 0.6s ease;">
+                        <img src="assets/images/mission_3d.png" alt="Mission" class="ai-icon">
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h3 class="card-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Our Mission</h3>
+                        <p class="card-body" style="font-size: 0.95rem; line-height: 1.6; color: var(--color-text-light);">To democratize access to premium estate planning, providing every family—regardless of their net worth—with the legal armor necessary to protect their assets, avoid probate, and ensure their final wishes are honored seamlessly.</p>
+                    </div>
+                </div>
+                <div class="mv-card card-3d-hover" style="background: var(--glass-bg); backdrop-filter: var(--glass-blur); border: var(--glass-border); border-left: 5px solid var(--color-accent); border-radius: 8px; box-shadow: var(--shadow-md); text-align: center; height: 100%;">
+                    <div style="margin-bottom: 1.5rem; transform: translateZ(40px); transition: transform 0.6s ease;">
+                        <img src="assets/images/vision_3d.png" alt="Vision" class="ai-icon">
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h3 class="card-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Our Vision</h3>
+                        <p class="card-body" style="font-size: 0.95rem; line-height: 1.6; color: var(--color-text-light);">To be the most trusted and innovative estate planning firm in the nation, leading the industry with empathetic counsel, impenetrable legal structures, and lifelong client relationships that span generations.</p>
+                    </div>
+                </div>
+                <div class="mv-card card-3d-hover" style="background: var(--glass-bg); backdrop-filter: var(--glass-blur); border: var(--glass-border); border-left: 5px solid var(--color-primary); border-radius: 8px; box-shadow: var(--shadow-md); text-align: center; height: 100%;">
+                    <div style="margin-bottom: 1.5rem; transform: translateZ(40px); transition: transform 0.6s ease;">
+                        <img src="assets/images/values_3d.png" alt="Core Values" class="ai-icon">
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h3 class="card-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Core Values</h3>
+                        <p class="card-body" style="font-size: 0.95rem; line-height: 1.6; color: var(--color-text-light);">Integrity, empathy, and absolute confidentiality form the foundation of our practice. We treat every client's family legacy with the same uncompromising dedication and respect as our very own.</p>
+                    </div>
+                </div>
+                <div class="mv-card card-3d-hover" style="background: var(--glass-bg); backdrop-filter: var(--glass-blur); border: var(--glass-border); border-left: 5px solid #22c55e; border-radius: 8px; box-shadow: var(--shadow-md); text-align: center; height: 100%;">
+                    <div style="margin-bottom: 1.5rem; transform: translateZ(40px); transition: transform 0.6s ease;">
+                        <img src="assets/images/promise_3d.png" alt="Our Promise" class="ai-icon">
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h3 class="card-title" style="font-size: 1.5rem; margin-bottom: 1rem;">Our Promise</h3>
+                        <p class="card-body" style="font-size: 0.95rem; line-height: 1.6; color: var(--color-text-light);">We stand by our work unconditionally. Our commitment is to provide transparent pricing, clear communication, and legally airtight documentation that performs exactly as intended when you need it most.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Estate Planning Philosophy -->
+    <section class="section-padding"
+        style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: #fff; position: relative; overflow: hidden; perspective: 1500px;">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle" style="color: var(--color-accent);">Our Approach</span>
+            <h2 class="section-title" style="color: #fff;">The Legacy Philosophy</h2>
+            <p style="max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; line-height: 1.8; color: rgba(255,255,255,0.85);">We
+                believe that estate planning is not merely a transaction; it is an ongoing relationship. A document
+                drafted today may not serve you tomorrow. Our philosophy is rooted in proactive adaptability, ensuring
+                your legal structures evolve alongside your life events, financial growth, and changing legislation.</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 4rem;">
+                <div class="card-3d-hover" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                    <div style="transform: translateZ(40px); transition: transform 0.6s ease; margin-bottom: 1.5rem;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
+                            <i class="fas fa-handshake" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                        </div>
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h4 style="font-size: 1.4rem; color: #fff; margin-bottom: 0.8rem;">Empathetic Counsel</h4>
+                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">We listen first, plan second. Understanding your family dynamic is our priority.</p>
+                    </div>
+                </div>
+
+                <div class="card-3d-hover" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                    <div style="transform: translateZ(40px); transition: transform 0.6s ease; margin-bottom: 1.5rem;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
+                            <i class="fas fa-shield-alt" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                        </div>
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h4 style="font-size: 1.4rem; color: #fff; margin-bottom: 0.8rem;">Ironclad Protection</h4>
+                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">Legally airtight documentation that stands up to the strictest judicial scrutiny.</p>
+                    </div>
+                </div>
+
+                <div class="card-3d-hover" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                    <div style="transform: translateZ(40px); transition: transform 0.6s ease; margin-bottom: 1.5rem;">
+                        <div style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
+                            <i class="fas fa-sync" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                        </div>
+                    </div>
+                    <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
+                        <h4 style="font-size: 1.4rem; color: #fff; margin-bottom: 0.8rem;">Lifelong Partnership</h4>
+                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">Continuously adapting and updating your plans as your life evolves.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Team Highlights (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Legal Experts</span>
+            <h2 class="section-title">Meet Our Attorneys</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">A dedicated team of specialized estate planning lawyers
+                committed to your family's security.</p>
+
+            <div class="grid-4 text-center">
+                <div class="card card-3d-hover" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&h=400&q=80"
+                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 class="card-title" style="margin-bottom: 0.5rem;">James Harrison</h3>
+                        <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Managing Partner</p>
+                        <p class="card-body" style="font-size: 0.9rem;">20+ years of expertise in complex trust
+                            structures and high-net-worth estate preservation.</p>
+                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                            <div class="social-icons" style="justify-content: center; width: 100%;">
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-3d-hover" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&h=400&q=80"
+                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 class="card-title" style="margin-bottom: 0.5rem;">Elena Rodriguez</h3>
+                        <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Senior Probate Attorney
+                        </p>
+                        <p class="card-body" style="font-size: 0.9rem;">Specializes in navigating complex probate
+                            litigation and seamless estate administration.</p>
+                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                            <div class="social-icons" style="justify-content: center; width: 100%;">
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-3d-hover" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&h=400&q=80"
+                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 class="card-title" style="margin-bottom: 0.5rem;">Marcus Chen</h3>
+                        <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Asset Protection
+                            Specialist</p>
+                        <p class="card-body" style="font-size: 0.9rem;">Expert in designing irrevocable trusts that
+                            shield family wealth from creditors and lawsuits.</p>
+                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                            <div class="social-icons" style="justify-content: center; width: 100%;">
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card card-3d-hover" style="padding: 0; overflow: hidden;">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&h=400&q=80"
+                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 class="card-title" style="margin-bottom: 0.5rem;">David Thompson</h3>
+                        <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Tax Strategy Counsel
+                        </p>
+                        <p class="card-body" style="font-size: 0.9rem;">Dedicated to minimizing estate taxes through
+                            advanced charitable and generation-skipping trusts.</p>
+                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                            <div class="social-icons" style="justify-content: center; width: 100%;">
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fab fa-linkedin-in"></i></a>
+                                <a href="#"
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                        class="fas fa-envelope"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Why Families Trust Us (4 Cards) -->
+    <section class="section-padding">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Our Promise</span>
+            <h2 class="section-title">Why Families Choose Legacy</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">We set the standard for legal excellence and compassionate
+                client service in estate planning.</p>
+
+            <style>
+                .zigzag-container {
+                    max-width: 1000px;
+                    margin: 4rem auto 0;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5rem;
+                }
+                .zigzag-row {
+                    display: flex;
+                    align-items: center;
+                    gap: 5rem;
+                    opacity: 0.9;
+                    transition: all 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+                    border: 1px solid rgba(0,0,0,0.1);
+                    border-radius: 20px;
+                    padding: 3rem;
+                    background: var(--color-white);
+                    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+                }
+                [data-theme="dark"] .zigzag-row {
+                    border-color: rgba(255,255,255,0.1);
+                    background: var(--glass-bg);
+                }
+                .zigzag-row:hover {
+                    opacity: 1;
+                    transform: scale(1.02);
+                    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+                }
+                .zigzag-row.reverse {
+                    flex-direction: row-reverse;
+                }
+                .zigzag-icon-container {
+                    flex: 1;
+                    text-align: center;
+                    transform: perspective(1000px) rotateY(15deg) translateZ(0);
+                    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+                }
+                .zigzag-row.reverse .zigzag-icon-container {
+                    transform: perspective(1000px) rotateY(-15deg) translateZ(0);
+                }
+                .zigzag-row:hover .zigzag-icon-container {
+                    transform: perspective(1000px) rotateY(0deg) translateZ(60px);
+                }
+                .zigzag-icon {
+                    font-size: 6rem;
+                    text-shadow: 0 15px 30px rgba(0,0,0,0.1);
+                    background: -webkit-linear-gradient(45deg, var(--color-secondary), var(--color-accent));
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+                [data-theme="dark"] .zigzag-icon {
+                    text-shadow: 0 15px 30px rgba(255,255,255,0.05);
+                }
+                .zigzag-content {
+                    flex: 1.5;
+                    text-align: left;
+                }
+                .zigzag-row.reverse .zigzag-content {
+                    text-align: right;
+                }
+                .zigzag-title {
+                    font-size: 2.2rem;
+                    margin-bottom: 1rem;
+                    position: relative;
+                    display: inline-block;
+                }
+                .zigzag-title::after {
+                    content: '';
+                    position: absolute;
+                    bottom: -5px;
+                    left: 0;
+                    width: 0;
+                    height: 4px;
+                    background: var(--color-accent);
+                    transition: width 0.5s ease;
+                    border-radius: 2px;
+                }
+                .zigzag-row.reverse .zigzag-title::after {
+                    left: auto;
+                    right: 0;
+                }
+                .zigzag-row:hover .zigzag-title::after {
+                    width: 100%;
+                }
+                @media (max-width: 768px) {
+                    .zigzag-row, .zigzag-row.reverse {
+                        flex-direction: column;
+                        text-align: center;
+                        gap: 2rem;
+                    }
+                    .zigzag-content, .zigzag-row.reverse .zigzag-content {
+                        text-align: center;
+                    }
+                    .zigzag-row.reverse .zigzag-title::after, .zigzag-title::after {
+                        left: 50%;
+                        transform: translateX(-50%);
+                    }
+                }
+            </style>
+            
+            <div class="zigzag-container">
+                <div class="zigzag-row">
+                    <div class="zigzag-icon-container">
+                        <i class="fas fa-user-shield zigzag-icon"></i>
+                    </div>
+                    <div class="zigzag-content">
+                        <h3 class="zigzag-title">Fiduciary Duty</h3>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">We are legally and morally bound to act entirely in your best interest, guaranteeing unbiased, protective legal advice.</p>
+                    </div>
+                </div>
+
+                <div class="zigzag-row reverse">
+                    <div class="zigzag-icon-container">
+                        <i class="fas fa-award zigzag-icon"></i>
+                    </div>
+                    <div class="zigzag-content">
+                        <h3 class="zigzag-title">Award-Winning Team</h3>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">Our attorneys consistently receive top industry ratings and recognition for excellence in trust and estate law.</p>
+                    </div>
+                </div>
+
+                <div class="zigzag-row">
+                    <div class="zigzag-icon-container">
+                        <i class="fas fa-lock zigzag-icon"></i>
+                    </div>
+                    <div class="zigzag-content">
+                        <h3 class="zigzag-title">Strict Confidentiality</h3>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">Your family dynamics and financial details are protected by attorney-client privilege and bank-level data encryption.</p>
+                    </div>
+                </div>
+
+                <div class="zigzag-row reverse">
+                    <div class="zigzag-icon-container">
+                        <i class="fas fa-hands-helping zigzag-icon"></i>
+                    </div>
+                    <div class="zigzag-content">
+                        <h3 class="zigzag-title">Transparent Pricing</h3>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">We provide flat-fee structures for all planning packages so you know the exact cost upfront.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate
+                        planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.
+                    </p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

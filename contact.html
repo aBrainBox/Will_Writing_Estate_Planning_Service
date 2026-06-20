@@ -1,0 +1,277 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+        }
+        @media (max-width: 900px) {
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+        .contact-info-card {
+            background: var(--color-white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        [data-theme="dark"] .contact-info-card { border-color: rgba(255,255,255,0.05); }
+        .contact-icon {
+            color: var(--color-accent);
+            font-size: 2rem;
+        }
+        .contact-form {
+            background: var(--color-white);
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        [data-theme="dark"] .contact-form { border-color: rgba(255,255,255,0.05); }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 8px;
+            outline: none;
+            background: var(--color-light-gray);
+            font-family: inherit;
+        }
+        [data-theme="dark"] .form-group input, [data-theme="dark"] .form-group textarea {
+            background: var(--color-primary);
+            border-color: rgba(255,255,255,0.1);
+            color: #fff;
+        }
+        .map-container {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            height: 400px;
+            background: #e5e3df; /* Map placeholder background */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">Get In Touch</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Whether you have a quick question or are ready to begin the planning process, our legal team is here to assist you.</p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container">
+            
+            <div class="contact-grid">
+                <!-- 2. Contact Information -->
+                <div class="reveal-left">
+                    <h2 class="section-title" style="font-size: 2rem;">Contact Details</h2>
+                    <p style="margin-bottom: 2rem;">Reach out to us directly through any of the channels below.</p>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">Main Office</h4>
+                            <p style="margin:0; color: var(--color-text-light);">100 Legal Plaza, Suite 400<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">Phone</h4>
+                            <p style="margin:0; color: var(--color-text-light);">Toll Free: 1-800-LEGACY-NOW<br>Local: (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">Email Address</h4>
+                            <p style="margin:0; color: var(--color-text-light);">info@legacyplanning.com<br>support@legacyplanning.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-card">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.5rem;">Business Hours</h4>
+                            <p style="margin:0; color: var(--color-text-light);">Monday - Friday: 9:00 AM - 6:00 PM<br>Weekend Consultations by Appt.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 3. Contact Form -->
+                <div class="reveal-right">
+                    <div class="contact-form">
+                        <h2 class="mb-4">Send Us a Message</h2>
+                        <form action="#" method="POST">
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Subject</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Your Message</label>
+                                <textarea rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. Office Location (Map) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Visit Us</span>
+                <h2 class="section-title">Our Office Location</h2>
+            </div>
+            
+            <div class="map-container mt-4 relative">
+                <!-- Using a placeholder map image since actual iframes might break or require API keys -->
+                <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1920&q=80" alt="Map View" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.7;">
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: var(--color-primary); color: #fff; padding: 1rem 2rem; border-radius: 50px; font-weight: bold; box-shadow: var(--shadow-lg); border: 2px solid var(--color-accent);">
+                    <i class="fas fa-map-marker-alt text-accent mr-2"></i> 100 Legal Plaza, NY
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Consultation CTA -->
+    <section class="section-padding" style="background: var(--gradient-primary); color: #fff; text-align: center;">
+        <div class="container reveal-up">
+            <h2 class="hero-title" style="font-size: 2.5rem; margin-bottom: 1rem;">Ready to Secure Your Future?</h2>
+            <p style="margin-bottom: 2rem;">Stop putting it off. Schedule your comprehensive strategy session with an expert attorney today.</p>
+            <a href="consultation.html" class="btn btn-accent" style="padding: 1rem 3rem; font-size: 1.1rem;">Book Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+

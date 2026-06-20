@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estate Planning Guide - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .inner-hero {
+            padding: 150px 0 80px;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+        }
+        .guide-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .guide-section img {
+            border-radius: 16px;
+            box-shadow: var(--shadow-lg);
+        }
+        @media (max-width: 900px) {
+            .guide-section { grid-template-columns: 1fr; gap: 2rem; }
+            .guide-section.reverse { direction: rtl; }
+            .guide-section.reverse > * { direction: ltr; }
+        }
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            background: var(--color-white);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+        }
+        [data-theme="dark"] .checklist-item { background: var(--color-light-gray); }
+        .checklist-icon {
+            color: var(--color-accent);
+            font-size: 1.5rem;
+            margin-top: 0.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link">Home <i class="fas fa-chevron-down" style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link active">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero -->
+    <section class="inner-hero">
+        <div class="container reveal-up active">
+            <h1 class="hero-title">The Complete Guide to Estate Planning</h1>
+            <p class="hero-subtitle" style="max-width: 700px; margin: 0 auto;">Everything you need to know about wills, trusts, and inheritance protection to make informed decisions for your family's future.</p>
+        </div>
+    </section>
+
+    <!-- 2. Understanding Wills -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container guide-section reveal-up">
+            <div>
+                <span class="section-subtitle">The Foundation</span>
+                <h2 class="section-title">Understanding Wills</h2>
+                <p>A Last Will and Testament is the foundational document of any estate plan. It provides legally binding instructions regarding the distribution of your assets after you pass away. Without a will, the state intestacy laws dictate who receives your property, which may starkly contrast with your actual desires.</p>
+                <h4 style="margin-top: 1.5rem;">Key Functions of a Will:</h4>
+                <ul style="padding-left: 1.5rem; margin-top: 1rem;">
+                    <li style="margin-bottom: 0.8rem;"><strong>Asset Distribution:</strong> Specifically state who receives property, heirlooms, and financial accounts.</li>
+                    <li style="margin-bottom: 0.8rem;"><strong>Appoint an Executor:</strong> Name a trusted individual to handle the administrative tasks of closing your estate.</li>
+                    <li style="margin-bottom: 0.8rem;"><strong>Guardianship:</strong> The only place you can legally designate a guardian for minor children.</li>
+                </ul>
+                <p style="margin-top: 1.5rem; font-style: italic;">*Note: A will must go through the public probate court process before assets can be distributed.</p>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80" alt="Will Document Signing">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Understanding Trusts -->
+    <section class="section-padding" style="background-color: var(--color-light-gray);">
+        <div class="container guide-section reverse reveal-up">
+            <div>
+                <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80" alt="Trust Planning Meeting">
+            </div>
+            <div>
+                <span class="section-subtitle">Advanced Control</span>
+                <h2 class="section-title">Understanding Trusts</h2>
+                <p>While a will is essential, a Trust offers significant advantages, primarily the ability to avoid the lengthy and expensive probate process. A Revocable Living Trust is a legal entity you create to hold your assets while you are alive, managed by you (the Trustee), and passed to beneficiaries privately upon your death.</p>
+                <h4 style="margin-top: 1.5rem;">Why Choose a Trust?</h4>
+                <ul style="padding-left: 1.5rem; margin-top: 1rem;">
+                    <li style="margin-bottom: 0.8rem;"><strong>Probate Avoidance:</strong> Assets in a trust transfer directly to beneficiaries, saving months or years of court delays.</li>
+                    <li style="margin-bottom: 0.8rem;"><strong>Privacy:</strong> Unlike a will, a trust is a private document not available in public court records.</li>
+                    <li style="margin-bottom: 0.8rem;"><strong>Incapacity Protection:</strong> Allows a successor trustee to manage your finances seamlessly if you become incapacitated.</li>
+                    <li style="margin-bottom: 0.8rem;"><strong>Staggered Distribution:</strong> Prevent young beneficiaries from receiving large lump sums by dictating age-based distributions.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Asset Protection Guide -->
+    <section class="section-padding" style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: #fff;">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle" style="color: var(--color-accent);">Fortify Your Wealth</span>
+            <h2 class="section-title" style="color: #fff;">Asset Protection Strategies</h2>
+            <p style="max-width: 800px; margin: 0 auto 3rem; color: rgba(255,255,255,0.9);">Protecting your wealth from creditors, lawsuits, and predatory taxation requires proactive structuring. Revocable trusts provide no creditor protection for the grantor. For true asset protection, we utilize specialized structures.</p>
+            
+            <div class="grid-4 text-left">
+                <div class="card card-3d-hover" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff;">
+                    <h3 class="card-title text-accent">Irrevocable Trusts</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">By permanently removing assets from your estate, they are legally shielded from personal liability claims and future estate taxes.</p>
+                </div>
+                <div class="card card-3d-hover" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff;">
+                    <h3 class="card-title text-accent">LLCs & FLPs</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">Using Limited Liability Companies or Family Limited Partnerships to isolate risky assets (like rental properties) from your personal wealth.</p>
+                </div>
+                <div class="card card-3d-hover" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff;">
+                    <h3 class="card-title text-accent">Homestead Exemptions</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">Leveraging state-specific homestead laws to protect the equity in your primary residence from forced sale by creditors.</p>
+                </div>
+                <div class="card card-3d-hover" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff;">
+                    <h3 class="card-title text-accent">Insurance Architecture</h3>
+                    <p class="card-body" style="color: rgba(255,255,255,0.8); font-size: 0.95rem;">Strategic use of umbrella policies and Irrevocable Life Insurance Trusts (ILITs) to provide tax-free liquidity upon death.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Planning Checklist -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container reveal-up">
+            <div class="text-center">
+                <span class="section-subtitle">Take Action</span>
+                <h2 class="section-title">Your Planning Checklist</h2>
+                <p style="max-width: 600px; margin: 0 auto 3rem;">Follow these crucial steps to begin organizing your estate securely.</p>
+            </div>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="checklist-item">
+                    <div class="checklist-icon"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">1. Inventory Your Assets & Debts</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">Compile a comprehensive list of bank accounts, investments, real estate, business interests, life insurance policies, and outstanding debts.</p>
+                    </div>
+                </div>
+                
+                <div class="checklist-item">
+                    <div class="checklist-icon"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">2. Choose Your Fiduciaries</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">Carefully select who will act as your Executor, Successor Trustee, Power of Attorney agents, and Guardians for minor children.</p>
+                    </div>
+                </div>
+                
+                <div class="checklist-item">
+                    <div class="checklist-icon"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">3. Determine Beneficiaries</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">Decide exactly who receives what. Consider contingencies if a primary beneficiary pre-deceases you.</p>
+                    </div>
+                </div>
+                
+                <div class="checklist-item">
+                    <div class="checklist-icon"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">4. Consult with an Attorney</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">Hire a specialized estate planning lawyer to draft the documents correctly according to your state's laws to ensure they are binding.</p>
+                    </div>
+                </div>
+                
+                <div class="checklist-item">
+                    <div class="checklist-icon"><i class="fas fa-check-circle"></i></div>
+                    <div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">5. Fund Your Trust & Update Designations</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">A trust only protects assets placed inside it. You must retitle deeds and update account beneficiary designations to align with your plan.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="consultation.html" class="btn btn-primary">Start Your Plan Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
+
+
+

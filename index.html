@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-balance-scale"></i> Legacy
+            </a>
+            <div class="nav-menu">
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link active">Home <i class="fas fa-chevron-down"
+                            style="font-size: 0.8em; margin-left: 4px;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="index.html">Home 1</a>
+                        <a href="home-2.html">Home 2</a>
+                    </div>
+                </div>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="service-packages.html" class="nav-link">Service Packages</a>
+                <a href="consultation.html" class="nav-link">Consultation</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button class="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Premium Hero Banner -->
+    <section class="hero-section">
+        <div class="hero-bg">
+            <img src="assets/images/hero_family.png" alt="Family Legacy Planning">
+            <!-- Fallback if not generated: <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1920&q=80" alt="Family"> -->
+        </div>
+        <div class="container relative">
+            <div class="hero-content reveal-left active">
+                <h1 class="hero-title">Secure Your Family's Legacy Today</h1>
+                <p class="hero-subtitle">Comprehensive estate planning, will writing, and trust services tailored to
+                    protect your assets and provide peace of mind for generations to come.</p>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="consultation.html" class="btn btn-accent">Book Free Consultation</a>
+                    <a href="services.html" class="btn btn-outline" style="color: #fff; border-color: #fff;">Explore
+                        Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Estate Planning Services Overview (4 Cards) -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Our Expertise</span>
+            <h2 class="section-title">Comprehensive Legal Services</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">We provide end-to-end estate planning solutions designed
+                to navigate complex legal frameworks and safeguard your wealth.</p>
+
+            <div class="grid-4 text-left">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3 class="card-title">Will Writing</h3>
+                    <p class="card-body">Legally binding documents ensuring your exact wishes are followed regarding
+                        asset distribution and guardianship.</p>
+                    <div class="card-footer">
+                        <a href="services.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="card-title">Trust Formation</h3>
+                    <p class="card-body">Create living or testamentary trusts to protect assets from probate, minimize
+                        taxes, and control distribution.</p>
+                    <div class="card-footer">
+                        <a href="services.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-gavel"></i></div>
+                    <h3 class="card-title">Probate Guidance</h3>
+                    <p class="card-body">Expert legal assistance for executors to navigate the complex probate process
+                        smoothly and efficiently.</p>
+                    <div class="card-footer">
+                        <a href="services.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3 class="card-title">Power of Attorney</h3>
+                    <p class="card-body">Designate trusted individuals to handle your financial and medical decisions if
+                        you become incapacitated.</p>
+                    <div class="card-footer">
+                        <a href="services.html" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Why Estate Planning Matters (4 Cards) -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center reveal-up">
+                <span class="section-subtitle">The Importance</span>
+                <h2 class="section-title">Why Plan Your Estate?</h2>
+                <p style="max-width: 600px; margin: 0 auto 3rem;">A well-crafted estate plan is not just for the
+                    wealthy; it's a fundamental necessity for protecting everyone you love.</p>
+            </div>
+
+            <div class="bento-grid-3d">
+                <div class="bento-card large">
+                    <img src="assets/images/Protect Loved Ones.png" alt="Protect Loved Ones" style="display: block; width: 100%; height: auto; object-fit: cover; margin: 0; transform: translateZ(40px); transition: transform 0.6s ease;">
+                    <div class="bento-content text-center" style="align-self: center; text-align: center;">
+                        <h3 class="bento-title text-center">Protect Loved Ones</h3>
+                        <p class="text-center" style="margin: 0 auto;">Ensure your spouse, children, and dependents are financially secure
+                            and cared for according to your terms.</p>
+                        <div class="bento-action" style="display: flex; justify-content: center;">
+                            <a href="estate-planning-guide.html" class="btn btn-outline" style="color: #fff; border-color: #fff;">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-card tall">
+                    <img src="assets/images/Avoid Family Disputes.png" alt="Avoid Family Disputes" style="display: block; width: 100%; height: auto; object-fit: cover; margin: 0; transform: translateZ(40px); transition: transform 0.6s ease;">
+                    <div class="bento-content text-center" style="align-self: center; text-align: center;">
+                        <h3 class="bento-title text-center">Avoid Family Disputes</h3>
+                        <p class="text-center">Clear, legally sound documentation prevents ambiguity, reducing the
+                            risk of painful familial legal battles.</p>
+                        <div class="bento-action" style="display: flex; justify-content: center;">
+                            <a href="estate-planning-guide.html" class="btn btn-outline">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-card wide">
+                    <img src="assets/images/Minimize Estate Taxes.png" alt="Minimize Estate Taxes" style="display: block; width: 100%; height: auto; object-fit: cover; margin: 0; transform: translateZ(40px); transition: transform 0.6s ease;">
+                    <div class="bento-content text-center" style="align-self: center; text-align: center;">
+                        <h3 class="bento-title text-center">Minimize Estate Taxes</h3>
+                        <p class="text-center">Strategic planning reduces tax burdens, ensuring more of your
+                            wealth transfers directly to your beneficiaries.</p>
+                        <div class="bento-action" style="display: flex; justify-content: center;">
+                            <a href="estate-planning-guide.html" class="btn btn-outline">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-card square">
+                    <img src="assets/images/Bypass Probate.png" alt="Bypass Probate" style="display: block; width: 100%; height: auto; object-fit: cover; margin: 0; transform: translateZ(40px); transition: transform 0.6s ease;">
+                    <div class="bento-content text-center" style="align-self: center; text-align: center;">
+                        <h3 class="bento-title text-center">Bypass Probate</h3>
+                        <p class="text-center">Structured trusts and asset titling allow your estate to bypass the
+                            lengthy, public, and costly probate courts.</p>
+                        <div class="bento-action" style="display: flex; justify-content: center;">
+                            <a href="estate-planning-guide.html" class="btn btn-outline">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Will & Trust Solutions (4 Cards) -->
+    <section class="section-padding"
+        style="background-color: var(--color-white); position: relative; overflow: hidden;">
+        <!-- Background decorative shape -->
+        <div
+            style="position: absolute; top: -10%; right: -5%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(212,175,55,0.05) 0%, rgba(255,255,255,0) 70%); z-index: 0;">
+        </div>
+
+        <div class="container relative z-10 text-center reveal-up">
+            <span class="section-subtitle">Tailored Solutions</span>
+            <h2 class="section-title">Customized Document Drafting</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">We create bespoke legal structures perfectly aligned with
+                your unique financial situation and family dynamics.</p>
+
+            <div class="grid-4 text-left">
+                <!-- Using realistic image placeholders -->
+                <div class="card" style="padding: 0;">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Simple Will" style="height: 200px; object-fit: cover; width: 100%;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title">Simple Testamentary Wills</h3>
+                        <p class="card-body">Straightforward directives for individuals with uncomplicated assets to
+                            outline distribution and guardianship.</p>
+                        <div class="card-footer mt-auto" style="border-top: none; padding-top: 0;">
+                            <a href="service-packages.html" class="btn btn-primary">View Packages</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" style="padding: 0;">
+                    <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Joint Wills" style="height: 200px; object-fit: cover; width: 100%;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title">Joint & Mutual Wills</h3>
+                        <p class="card-body">Coordinated estate planning for married couples to ensure mutual wishes are
+                            legally cemented.</p>
+                        <div class="card-footer mt-auto" style="border-top: none; padding-top: 0;">
+                            <a href="service-packages.html" class="btn btn-primary">View Packages</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" style="padding: 0;">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Living Trust" style="height: 200px; object-fit: cover; width: 100%;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title">Revocable Living Trusts</h3>
+                        <p class="card-body">Flexible asset management vehicles that allow you to maintain control
+                            during your lifetime and avoid probate.</p>
+                        <div class="card-footer mt-auto" style="border-top: none; padding-top: 0;">
+                            <a href="service-packages.html" class="btn btn-primary">View Packages</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" style="padding: 0;">
+                    <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=600&h=400&q=80"
+                        alt="Irrevocable Trust" style="height: 200px; object-fit: cover; width: 100%;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title">Irrevocable Asset Protection</h3>
+                        <p class="card-body">Advanced trust structures designed for robust creditor protection and
+                            significant estate tax mitigation.</p>
+                        <div class="card-footer mt-auto" style="border-top: none; padding-top: 0;">
+                            <a href="service-packages.html" class="btn btn-primary">View Packages</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Client Testimonials (4 Cards) -->
+    <section class="section-padding">
+        <div class="container text-center reveal-up">
+            <span class="section-subtitle">Our Reputation</span>
+            <h2 class="section-title">Trusted By Families</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">Read how our dedicated legal team has helped secure the
+                legacies of families across the nation.</p>
+
+            <div class="grid-4 text-left">
+                <div class="card" style="background: var(--gradient-primary); color: #fff;">
+                    <div style="color: var(--color-accent); font-size: 1.5rem; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="card-body" style="color: rgba(255,255,255,0.9); font-style: italic;">"The team at Legacy
+                        made a complex and intimidating process incredibly straightforward. Our family feels totally
+                        secure."</p>
+                    <div class="card-footer"
+                        style="border-color: rgba(255,255,255,0.1); justify-content: flex-start; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ccc; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=150&q=80"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 style="margin: 0; color: #fff; font-size: 1rem;">Michael T.</h4>
+                            <small style="color: rgba(255,255,255,0.6);">Business Owner</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div style="color: var(--color-accent); font-size: 1.5rem; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="card-body" style="font-style: italic;">"Setting up our living trust was handled with
+                        utmost professionalism. I highly recommend their estate planning services."</p>
+                    <div class="card-footer" style="justify-content: flex-start; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ccc; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 style="margin: 0; font-size: 1rem;">Sarah Jenkins</h4>
+                            <small class="text-text-light">Retiree</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div style="color: var(--color-accent); font-size: 1.5rem; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="card-body" style="font-style: italic;">"They caught critical issues in our old will that
+                        we hadn't noticed. Thorough, meticulous, and incredibly knowledgeable."</p>
+                    <div class="card-footer" style="justify-content: flex-start; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ccc; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=150&q=80"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 style="margin: 0; font-size: 1rem;">David & Emily R.</h4>
+                            <small class="text-text-light">Parents</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div style="color: var(--color-accent); font-size: 1.5rem; margin-bottom: 1rem;">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="card-body" style="font-style: italic;">"The probate process was overwhelming until we
+                        hired Legacy. They took the burden off our shoulders during a difficult time."</p>
+                    <div class="card-footer" style="justify-content: flex-start; align-items: center; gap: 1rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background: #ccc; overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+                                alt="Client">
+                        </div>
+                        <div>
+                            <h4 style="margin: 0; font-size: 1rem;">Robert C.</h4>
+                            <small class="text-text-light">Executor</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Consultation CTA Section -->
+    <section class="section-padding"
+        style="background: linear-gradient(135deg, rgba(15,23,42,0.95), rgba(37,99,235,0.85)), url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1920&q=80') center/cover; color: #fff; text-align: center;">
+        <div class="container reveal-up">
+            <h2 class="hero-title" style="font-size: 3rem; margin-bottom: 1rem;">Ready to Secure Your Legacy?</h2>
+            <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; color: rgba(255,255,255,0.9);">Schedule
+                a comprehensive, no-obligation consultation with our senior estate planning attorneys to discuss your
+                family's unique needs.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="consultation.html" class="btn btn-accent" style="padding: 1rem 3rem; font-size: 1.1rem;">Book
+                    Consultation Now</a>
+                <a href="contact.html" class="btn btn-outline"
+                    style="color: #fff; border-color: #fff; padding: 1rem 3rem; font-size: 1.1rem;">Contact Our
+                    Office</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <p class="footer-text">Protecting your family's future through comprehensive, professional estate
+                        planning and legal advisory services.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="estate-planning-guide.html">Planning Guide</a></li>
+                        <li><a href="service-packages.html">Packages</a></li>
+                        <li><a href="resources.html">Articles</a></li>
+                        <li><a href="consultation.html">Book Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-text">Subscribe to our newsletter for the latest legal updates and planning tips.
+                    </p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Legacy Estate Planning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

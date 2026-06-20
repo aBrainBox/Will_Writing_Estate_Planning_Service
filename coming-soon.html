@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon - Legacy Estate Planning</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .coming-soon-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.8)), url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+        }
+        .coming-soon-content {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            padding: 4rem 2rem;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.2);
+            box-shadow: var(--shadow-lg);
+        }
+        .cs-logo {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--color-accent);
+            margin-bottom: 2rem;
+        }
+        .timer-container {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+        .timer-box {
+            background: rgba(0,0,0,0.3);
+            border-radius: 12px;
+            padding: 1.5rem;
+            min-width: 120px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .timer-box span {
+            display: block;
+            font-size: 3rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            color: var(--color-accent);
+            line-height: 1;
+        }
+        .timer-box small {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: rgba(255,255,255,0.7);
+            margin-top: 0.5rem;
+            display: block;
+        }
+        .cs-newsletter {
+            max-width: 500px;
+            margin: 0 auto 3rem;
+        }
+        .cs-contact {
+            margin-top: 2rem;
+            color: rgba(255,255,255,0.8);
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .cs-contact p {
+            color: #fff;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="coming-soon-page">
+        <div class="coming-soon-content reveal-up active">
+            <!-- Launch Message -->
+            <div class="cs-logo"><i class="fas fa-balance-scale"></i> Legacy</div>
+            <h1 class="hero-title" style="font-size: 3rem;">We Are Launching Soon</h1>
+            <p style="color: rgba(255,255,255,0.8); font-size: 1.2rem;">Our new premium estate planning portal is almost ready. Prepare to secure your family's future with our comprehensive services.</p>
+            
+            <!-- Countdown Timer -->
+            <div class="timer-container" id="countdown">
+                <div class="timer-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+                <div class="timer-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+                <div class="timer-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+                <div class="timer-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+            </div>
+            
+            <!-- Newsletter Signup -->
+            <div class="cs-newsletter">
+                <p style="color: #fff; margin-bottom: 1rem;">Get notified when we go live:</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email Address" required>
+                    <button type="submit" class="btn btn-accent">Notify Me</button>
+                </form>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="social-icons" style="justify-content: center; margin-bottom: 2rem;">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            
+            <!-- Contact Information -->
+            <div class="cs-contact">
+                <p><i class="fas fa-phone mr-2"></i> 1-800-LEGACY-NOW</p>
+                <p><i class="fas fa-envelope mr-2"></i> info@legacyplanning.com</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple Countdown Timer Script
+        const countDownDate = new Date().getTime() + (30 * 24 * 60 * 60 * 1000); // 30 days from now
+
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countDownDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerHTML = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds;
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "LAUNCHED";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
+
+
+
