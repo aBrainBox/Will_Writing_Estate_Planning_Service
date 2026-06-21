@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register - Legacy Estate Planning</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         .split-layout {
             display: flex;
@@ -150,26 +150,27 @@
 <body>
 
     <div class="split-layout">
-        <div class="split-left relative reveal-left active">
-            <a href="index.html" class="back-home"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        <div class="split-left relative reveal-left active" style="width: 100%; max-width: 100%; flex: 1;">
+            <div style="position: absolute; top: 2rem; right: 2rem; display: flex; gap: 1rem; align-items: center;">
+                <button id="theme-toggle" class="icon-btn" style="color: var(--color-text-dark); background: transparent; border: none; font-size: 1.2rem; cursor: pointer;"><i class="fas fa-moon"></i></button>
+                <button id="rtl-toggle" class="icon-btn" style="color: var(--color-text-dark); background: transparent; border: none; font-size: 1.2rem; cursor: pointer;"><i class="fas fa-exchange-alt"></i></button>
+            </div>
             
             <div class="auth-card">
-                <div class="auth-logo">
+                <a href="index.html" class="auth-logo" style="text-decoration: none;">
                     <i class="fas fa-balance-scale"></i> Legacy
-                </div>
+                </a>
                 <h2 class="text-center mb-2">Create Your Account</h2>
                 <p class="text-center mb-4 text-text-light">Begin your secure estate planning journey today.</p>
                 
                 <form action="#" method="POST">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="fname">First Name</label>
-                            <input type="text" id="fname" placeholder="John" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="lname">Last Name</label>
-                            <input type="text" id="lname" placeholder="Doe" required>
-                        </div>
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" placeholder="John" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" placeholder="Doe" required>
                     </div>
                     <div class="form-group">
                         <label for="email">Email Address</label>
@@ -177,36 +178,51 @@
                     </div>
                     <div class="form-group">
                         <label for="password">Password</label>
-                        <input type="password" id="password" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required oninput="document.getElementById('pwd-bar').style.width = this.value.length > 5 ? '100%' : (this.value.length * 15 + '%')">
+                        <div style="position: relative;">
+                            <input type="password" id="password" placeholder="••••••••" required oninput="document.getElementById('pwd-bar').style.width = this.value.length > 5 ? '100%' : (this.value.length * 15 + '%')" style="padding-right: 2.5rem;">
+                            <i class="fas fa-eye" style="position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--color-text-light);" onclick="const pwd = document.getElementById('password'); if(pwd.type === 'password') { pwd.type = 'text'; this.classList.remove('fa-eye'); this.classList.add('fa-eye-slash'); } else { pwd.type = 'password'; this.classList.remove('fa-eye-slash'); this.classList.add('fa-eye'); }"></i>
+                        </div>
                         <div class="password-strength"><div id="pwd-bar"></div></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <div style="position: relative;">
+                            <input type="password" id="confirm-password" placeholder="••••••••" required style="padding-right: 2.5rem;">
+                            <i class="fas fa-eye" style="position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--color-text-light);" onclick="const pwd = document.getElementById('confirm-password'); if(pwd.type === 'password') { pwd.type = 'text'; this.classList.remove('fa-eye'); this.classList.add('fa-eye-slash'); } else { pwd.type = 'password'; this.classList.remove('fa-eye-slash'); this.classList.add('fa-eye'); }"></i>
+                        </div>
                     </div>
                     
                     <button type="submit" class="btn btn-primary auth-btn">Register Account</button>
                     
-                    <div class="auth-links">
-                        Already have an account? <a href="login.html">Log In</a>
+                    <div style="display: flex; align-items: center; margin: 1.5rem 0;">
+                        <div style="flex: 1; height: 1px; background: rgba(0,0,0,0.1);"></div>
+                        <span style="padding: 0 1rem; color: var(--color-text-light); font-size: 0.9rem;">or continue with</span>
+                        <div style="flex: 1; height: 1px; background: rgba(0,0,0,0.1);"></div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 1rem;">
+                        <button type="button" class="btn btn-outline" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 0.5rem; border-color: rgba(0,0,0,0.1); color: var(--color-text-dark); border-radius: 8px;">
+                            <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" style="width: 20px; height: 20px;"> Google
+                        </button>
+                        <button type="button" class="btn btn-outline" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 0.5rem; border-color: rgba(0,0,0,0.1); color: var(--color-text-dark); border-radius: 8px;">
+                            <i class="fab fa-apple" style="font-size: 1.2rem;"></i> Apple
+                        </button>
+                    </div>
+                    
+                    <div class="auth-links" style="margin-top: 1.5rem;">
+                        <span style="color: var(--color-text-light);">Already have an account? <a href="login.html">Log In</a></span>
                     </div>
                 </form>
             </div>
         </div>
         
-        <div class="split-right reveal-right active">
-            <div class="trust-message">
-                <h2>Why Register With Us?</h2>
-                <div class="benefits-area">
-                    <ul>
-                        <li><i class="fas fa-check-circle"></i> Secure, encrypted document storage</li>
-                        <li><i class="fas fa-check-circle"></i> Free initial legal consultation</li>
-                        <li><i class="fas fa-check-circle"></i> Access to premium planning guides</li>
-                        <li><i class="fas fa-check-circle"></i> Manage beneficiaries effortlessly</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+
     </div>
 
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
 
 

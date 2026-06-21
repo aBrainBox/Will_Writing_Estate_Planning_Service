@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Alternative - Legacy Estate Planning</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         /* Home 2 Specific Styles */
         .hero-2 {
@@ -13,6 +13,9 @@
             background: var(--color-light-gray);
             position: relative;
             overflow: hidden;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
         }
         [data-theme="dark"] .hero-2 {
             background: var(--color-primary);
@@ -115,14 +118,33 @@
 
         @media (max-width: 768px) {
             .hero-2-grid { flex-direction: column; }
-            .timeline::after { left: 31px; }
-            html[dir="rtl"] .timeline::after { right: 31px; left: auto; }
-            .timeline-item { width: 100%; padding-left: 70px; padding-right: 25px; }
-            html[dir="rtl"] .timeline-item { padding-right: 70px; padding-left: 25px; }
-            .timeline-item.right { left: 0; }
-            html[dir="rtl"] .timeline-item.right { right: 0; left: auto; }
-            .timeline-item.left::after, .timeline-item.right::after { left: 21px; }
-            html[dir="rtl"] .timeline-item.left::after, html[dir="rtl"] .timeline-item.right::after { right: 21px; left: auto; }
+            .timeline::after { left: 24px; }
+            html[dir="rtl"] .timeline::after { right: 24px; left: auto; }
+            
+            .timeline-item, .timeline-item.left, .timeline-item.right { 
+                width: 100% !important; 
+                padding-left: 60px !important; 
+                padding-right: 15px !important; 
+                left: 0 !important;
+            }
+            html[dir="rtl"] .timeline-item, html[dir="rtl"] .timeline-item.left, html[dir="rtl"] .timeline-item.right { 
+                padding-right: 60px !important; 
+                padding-left: 15px !important; 
+                right: 0 !important; 
+                left: auto !important; 
+            }
+            
+            .timeline-item::after, .timeline-item.left::after, .timeline-item.right::after { 
+                left: 15px !important; 
+            }
+            html[dir="rtl"] .timeline-item::after, html[dir="rtl"] .timeline-item.left::after, html[dir="rtl"] .timeline-item.right::after { 
+                right: 15px !important; 
+                left: auto !important; 
+            }
+            
+            .timeline-content {
+                padding: 1.5rem !important;
+            }
         }
     </style>
 </head>
@@ -144,16 +166,16 @@
                 </div>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="service-packages.html" class="nav-link">Service Packages</a>
+
                 <a href="consultation.html" class="nav-link">Consultation</a>
                 <a href="resources.html" class="nav-link">Resources</a>
-                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+
                 <a href="faq.html" class="nav-link">FAQ</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
                 <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
@@ -169,7 +191,7 @@
                 <span class="section-subtitle">Modern Estate Protection</span>
                 <h1 class="hero-title" style="color: var(--color-text-dark); margin-top: 1rem;">Designing Your Family's Financial Future</h1>
                 <p class="hero-subtitle" style="color: var(--color-text-light);">Moving beyond traditional wills. We architect comprehensive legacy plans using modern trust structures, tax mitigation strategies, and ironclad legal protections.</p>
-                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <div class="hero-buttons">
                     <a href="consultation.html" class="btn btn-primary">Start Your Plan</a>
                     <div style="display: flex; align-items: center; gap: 1rem; margin-left: 1rem;">
                         <div class="icon-btn" style="background: var(--color-white); color: var(--color-accent); font-size: 1.5rem;"><i class="fas fa-play-circle"></i></div>
@@ -179,7 +201,7 @@
             </div>
             <div class="hero-2-image reveal-right active floating-element">
                 <div class="hero-2-shape"></div>
-                <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80" alt="Consultation">
+                <img src="assets/images/home2-hero.png" alt="Consultation" style="width: 100%; height: auto; object-fit: cover;">
             </div>
         </div>
     </section>
@@ -237,7 +259,7 @@
                     <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent mr-2"></i> Bypass public probate courts entirely</li>
                     <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent mr-2"></i> Prevent wealth erosion from estate taxes</li>
                 </ul>
-                <a href="service-packages.html" class="btn btn-accent">Explore Protection Strategies</a>
+                <a href="service-packages.html" class="btn btn-accent" style="white-space: nowrap; text-align: center;">Explore Protection Strategies</a>
             </div>
         </div>
     </section>
@@ -322,38 +344,50 @@
             <p style="max-width: 600px; margin: 0 auto 3rem;">Clear answers to the most frequently asked questions about estate planning.</p>
             
             <div class="grid-4 text-left">
-                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
-                    <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> Do I need a Will if I'm not wealthy?</h3>
-                    <p class="card-body">Yes. A Will dictates guardianship of minor children and prevents state laws from deciding how your assets (even modest ones) are distributed.</p>
-                    <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none;">
-                        <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
+                    <img src="assets/images/Do%20I%20need%20a%20Will%20if%20I%27m%20not%20wealthy.png" alt="Do I need a Will" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> Do I need a Will if I'm not wealthy?</h3>
+                        <p class="card-body" style="flex-grow: 1;">Yes. A Will dictates guardianship of minor children and prevents state laws from deciding how your assets (even modest ones) are distributed.</p>
+                        <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
+                            <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                        </div>
                     </div>
                 </div>
-                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
-                    <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> What is Probate?</h3>
-                    <p class="card-body">Probate is the legal process of administering an estate. It can be lengthy, public, and costly. Proper planning can help bypass it.</p>
-                    <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none;">
-                        <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
+                    <img src="assets/images/What%20is%20Probate.png" alt="What is Probate" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> What is Probate?</h3>
+                        <p class="card-body" style="flex-grow: 1;">Probate is the legal process of administering an estate. It can be lengthy, public, and costly. Proper planning can help bypass it.</p>
+                        <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
+                            <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                        </div>
                     </div>
                 </div>
-                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
-                    <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> Will vs. Living Trust?</h3>
-                    <p class="card-body">A Will goes into effect upon death and requires probate. A Living Trust takes effect immediately and typically avoids probate.</p>
-                    <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none;">
-                        <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
+                    <img src="assets/images/Will%20vs.%20Living%20Trust.png" alt="Will vs Living Trust" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> Will vs. Living Trust?</h3>
+                        <p class="card-body" style="flex-grow: 1;">A Will goes into effect upon death and requires probate. A Living Trust takes effect immediately and typically avoids probate.</p>
+                        <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
+                            <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                        </div>
                     </div>
                 </div>
-                <div class="card card-3d-hover" style="background: var(--color-light-gray);">
-                    <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> How often should I update?</h3>
-                    <p class="card-body">We recommend reviewing your plan every 3-5 years, or after major life events like marriage, divorce, births, or significant purchases.</p>
-                    <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none;">
-                        <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
+                    <img src="assets/images/How%20often%20should%20I%20update.png" alt="How often should I update" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> How often should I update?</h3>
+                        <p class="card-body" style="flex-grow: 1;">We recommend reviewing your plan every 3-5 years, or after major life events like marriage, divorce, births, or significant purchases.</p>
+                        <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
+                            <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
+                        </div>
                     </div>
                 </div>
             </div>
             
-            <div class="mt-5 text-center">
-                <a href="faq.html" class="btn btn-primary mt-4">View All FAQs</a>
+            <div class="text-center" style="margin-top: 4rem;">
+                <a href="faq.html" class="btn btn-primary">View All FAQs</a>
             </div>
         </div>
     </section>
@@ -379,15 +413,15 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <div class="nav-logo mb-4"><i class="fas fa-balance-scale"></i> Legacy</div>
                     <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        
                     </div>
                 </div>
                 <div class="footer-col">
@@ -426,6 +460,9 @@
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
+
 
 
 

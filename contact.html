@@ -1,15 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Legacy Estate Planning</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         .inner-hero {
-            padding: 150px 0 80px;
-            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1920&q=80') center/cover;
+            padding: 180px 0 100px;
+            background: var(--color-primary);
             color: #fff;
             text-align: center;
         }
@@ -17,9 +17,20 @@
             display: grid;
             grid-template-columns: 1fr 2fr;
             gap: 3rem;
+            align-items: center;
         }
         @media (max-width: 900px) {
             .contact-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 768px) {
+            .contact-info-card {
+                flex-direction: column;
+                align-items: center !important;
+                text-align: center;
+                margin: 0 auto 1.5rem !important;
+                max-width: 350px;
+                width: 100%;
+            }
         }
         .contact-info-card {
             background: var(--color-white);
@@ -31,11 +42,31 @@
             align-items: flex-start;
             gap: 1rem;
             border: 1px solid rgba(0,0,0,0.05);
+            transition: all var(--transition-fast);
+        }
+        .contact-info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(212, 175, 55, 0.3);
         }
         [data-theme="dark"] .contact-info-card { border-color: rgba(255,255,255,0.05); }
         .contact-icon {
-            color: var(--color-accent);
-            font-size: 2rem;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+        }
+        .contact-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            mix-blend-mode: multiply;
+        }
+        [data-theme="dark"] .contact-icon img {
+            mix-blend-mode: screen;
+            filter: invert(1) hue-rotate(180deg) brightness(1.5) contrast(1.2);
         }
         .contact-form {
             background: var(--color-white);
@@ -43,6 +74,10 @@
             border-radius: 16px;
             box-shadow: var(--shadow-lg);
             border: 1px solid rgba(0,0,0,0.05);
+            margin-top: 6.5rem;
+        }
+        @media (max-width: 900px) {
+            .contact-form { margin-top: 0; }
         }
         [data-theme="dark"] .contact-form { border-color: rgba(255,255,255,0.05); }
         .form-group { margin-bottom: 1.5rem; }
@@ -88,16 +123,16 @@
                 </div>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="service-packages.html" class="nav-link">Service Packages</a>
+
                 <a href="consultation.html" class="nav-link">Consultation</a>
                 <a href="resources.html" class="nav-link">Resources</a>
-                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+
                 <a href="faq.html" class="nav-link">FAQ</a>
                 <a href="contact.html" class="nav-link active">Contact</a>
             </div>
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
                 <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
@@ -121,11 +156,13 @@
             <div class="contact-grid">
                 <!-- 2. Contact Information -->
                 <div class="reveal-left">
-                    <h2 class="section-title" style="font-size: 2rem;">Contact Details</h2>
-                    <p style="margin-bottom: 2rem;">Reach out to us directly through any of the channels below.</p>
+                    <div style="text-align: center;">
+                        <h2 class="section-title" style="font-size: 2rem;">Contact Details</h2>
+                        <p style="margin-bottom: 2rem;">Reach out to us directly through any of the channels below.</p>
+                    </div>
                     
                     <div class="contact-info-card">
-                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-icon"><img src="assets/images/icon-location.png" alt="Location Icon"></div>
                         <div>
                             <h4 style="margin-bottom: 0.5rem;">Main Office</h4>
                             <p style="margin:0; color: var(--color-text-light);">100 Legal Plaza, Suite 400<br>New York, NY 10001</p>
@@ -133,7 +170,7 @@
                     </div>
                     
                     <div class="contact-info-card">
-                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-icon"><img src="assets/images/icon-phone.png" alt="Phone Icon"></div>
                         <div>
                             <h4 style="margin-bottom: 0.5rem;">Phone</h4>
                             <p style="margin:0; color: var(--color-text-light);">Toll Free: 1-800-LEGACY-NOW<br>Local: (555) 123-4567</p>
@@ -141,7 +178,7 @@
                     </div>
                     
                     <div class="contact-info-card">
-                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-icon"><img src="assets/images/icon-email.png" alt="Email Icon"></div>
                         <div>
                             <h4 style="margin-bottom: 0.5rem;">Email Address</h4>
                             <p style="margin:0; color: var(--color-text-light);">info@legacyplanning.com<br>support@legacyplanning.com</p>
@@ -149,7 +186,7 @@
                     </div>
                     
                     <div class="contact-info-card">
-                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-icon"><img src="assets/images/icon-clock.png" alt="Clock Icon"></div>
                         <div>
                             <h4 style="margin-bottom: 0.5rem;">Business Hours</h4>
                             <p style="margin:0; color: var(--color-text-light);">Monday - Friday: 9:00 AM - 6:00 PM<br>Weekend Consultations by Appt.</p>
@@ -160,7 +197,7 @@
                 <!-- 3. Contact Form -->
                 <div class="reveal-right">
                     <div class="contact-form">
-                        <h2 class="mb-4">Send Us a Message</h2>
+                        <h2 class="mb-4" style="text-align: center;">Send Us a Message</h2>
                         <form action="#" method="POST">
                             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
                                 <div class="form-group">
@@ -225,15 +262,15 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <div class="nav-logo mb-4"><i class="fas fa-balance-scale"></i> Legacy</div>
                     <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        
                     </div>
                 </div>
                 <div class="footer-col">
@@ -272,6 +309,8 @@
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
 
 
 

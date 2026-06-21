@@ -1,15 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estate Planning Guide - Legacy Estate Planning</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         .inner-hero {
-            padding: 150px 0 80px;
-            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1920&q=80') center/cover;
+            padding: 180px 0 100px;
+            background: var(--color-primary);
             color: #fff;
             text-align: center;
         }
@@ -37,12 +37,70 @@
             padding: 1.5rem;
             border-radius: 12px;
             box-shadow: var(--shadow-sm);
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            transform-style: preserve-3d;
+            border: 1px solid rgba(0,0,0,0.05);
         }
-        [data-theme="dark"] .checklist-item { background: var(--color-light-gray); }
+        [data-theme="dark"] .checklist-item { 
+            background: var(--color-light-gray); 
+            border-color: rgba(255,255,255,0.05);
+        }
+        .checklist-item:hover {
+            transform: translateY(-8px) rotateX(4deg);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+            border-color: rgba(212, 175, 55, 0.3);
+        }
+        .checklist-item > div {
+            transition: transform 0.5s ease;
+        }
+        .checklist-item:hover > div {
+            transform: translateZ(20px);
+        }
         .checklist-icon {
             color: var(--color-accent);
             font-size: 1.5rem;
             margin-top: 0.2rem;
+            transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .checklist-item:hover .checklist-icon {
+            transform: translateZ(40px) scale(1.15) rotateY(15deg);
+        }
+        .aligned-text {
+            text-align: justify;
+            text-justify: inter-word;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            color: var(--color-text-light);
+        }
+        .left-title {
+            text-align: left !important;
+        }
+        .left-title::after {
+            left: 0 !important;
+            transform: none !important;
+            margin: 0 !important;
+        }
+        .custom-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 1.5rem;
+        }
+        .custom-list li {
+            position: relative;
+            padding-left: 2rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.7;
+            color: var(--color-text-light);
+            text-align: justify;
+        }
+        .custom-list li::before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            color: var(--color-accent);
+            position: absolute;
+            left: 0;
+            top: 2px;
         }
     </style>
 </head>
@@ -64,16 +122,16 @@
                 </div>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="service-packages.html" class="nav-link">Service Packages</a>
+
                 <a href="consultation.html" class="nav-link">Consultation</a>
                 <a href="resources.html" class="nav-link">Resources</a>
-                <a href="estate-planning-guide.html" class="nav-link active">Estate Planning Guide</a>
+
                 <a href="faq.html" class="nav-link">FAQ</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
                 <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
@@ -90,20 +148,98 @@
         </div>
     </section>
 
+    <!-- Dynamic Article View -->
+    <section id="dynamic-article" class="section-padding" style="background-color: var(--color-light-gray); display: none;">
+        <div class="container reveal-up">
+            <div class="text-center" style="max-width: 800px; margin: 0 auto 2rem;">
+                <small id="dynamic-category" style="color: var(--color-secondary); font-weight: 600; margin-bottom: 0.5rem; display: block; font-size: 1rem;"></small>
+                <h2 id="dynamic-title" class="section-title" style="margin-bottom: 1rem;"></h2>
+                <p id="dynamic-subtitle" style="font-size: 1.1rem; color: var(--color-text-light);"></p>
+            </div>
+            <div style="max-width: 1000px; margin: 0 auto; text-align: center;">
+                <img id="dynamic-image" src="" alt="Article Image" style="width: 100%; max-height: 500px; object-fit: cover; border-radius: 12px; box-shadow: var(--shadow-md); margin-bottom: 3rem;">
+            </div>
+            <div class="article-content" style="max-width: 800px; margin: 0 auto; background: var(--color-white); padding: 3rem; border-radius: 12px; box-shadow: var(--shadow-sm);">
+                <p id="dynamic-text" style="font-size: 1.1rem; line-height: 1.8; color: var(--color-text-dark); margin-bottom: 1.5rem; font-weight: 600;"></p>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--color-text-dark); margin-bottom: 1.5rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur vel lectus non metus sagittis interdum. Nulla facilisi. Sed nec dignissim libero. Nullam at urna vel augue fermentum tempor. Sed fermentum magna quis urna vestibulum, et convallis neque consequat.</p>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--color-text-dark);">Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Phasellus vitae dolor eget lacus sodales convallis. Integer elementum lorem nec ligula dictum, a dapibus libero viverra. Mauris ut efficitur nisl. Sed sit amet dui ut dolor varius sollicitudin.</p>
+                <div style="margin-top: 3rem; text-align: center;">
+                    <a href="resources.html" class="btn btn-outline"><i class="fas fa-arrow-left"></i> Back to Resources</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const articleId = urlParams.get('article');
+            
+            const articles = {
+                'trusts': {
+                    cat: 'TRUSTS',
+                    title: 'Top 5 Reasons You Need a Living Trust',
+                    img: 'assets/images/Top 5 Reasons You Need a Living Trust.png',
+                    text: 'Explore the critical advantages of setting up a revocable living trust over a standard will.'
+                },
+                'probate': {
+                    cat: 'PROBATE',
+                    title: 'Navigating the Probate Maze in 2026',
+                    img: 'assets/images/Navigating the Probate Maze in 2026.png',
+                    text: 'A step-by-step breakdown of the probate process and how to avoid common pitfalls.'
+                },
+                'family': {
+                    cat: 'FAMILY',
+                    title: 'Talking to Your Parents About Their Estate',
+                    img: 'assets/images/Talking to Your Parents About Their Estate.png',
+                    text: 'Approaching sensitive conversations with aging parents regarding their final wishes.'
+                },
+                'taxes': {
+                    cat: 'TAXES',
+                    title: 'Recent Changes to Estate Tax Laws',
+                    img: 'assets/images/Recent Changes to Estate Tax Laws.png',
+                    text: 'How the new legislative tax thresholds impact your high-net-worth estate plan.'
+                }
+            };
+
+            if (articleId && articles[articleId]) {
+                const allSections = document.querySelectorAll('section');
+                allSections.forEach(sec => {
+                    if (!sec.classList.contains('inner-hero') && sec.id !== 'dynamic-article') {
+                        sec.style.display = 'none';
+                    }
+                });
+
+                const a = articles[articleId];
+                document.getElementById('dynamic-category').textContent = a.cat;
+                document.getElementById('dynamic-title').textContent = a.title;
+                document.getElementById('dynamic-image').src = a.img;
+                document.getElementById('dynamic-text').textContent = a.text;
+                
+                document.getElementById('dynamic-article').style.display = 'block';
+                
+                const heroTitle = document.querySelector('.hero-title');
+                if (heroTitle) heroTitle.textContent = "Educational Article";
+                const heroSub = document.querySelector('.hero-subtitle');
+                if (heroSub) heroSub.style.display = 'none';
+            }
+        });
+    </script>
+
     <!-- 2. Understanding Wills -->
     <section class="section-padding" style="background-color: var(--color-white);">
         <div class="container guide-section reveal-up">
             <div>
-                <span class="section-subtitle">The Foundation</span>
-                <h2 class="section-title">Understanding Wills</h2>
-                <p>A Last Will and Testament is the foundational document of any estate plan. It provides legally binding instructions regarding the distribution of your assets after you pass away. Without a will, the state intestacy laws dictate who receives your property, which may starkly contrast with your actual desires.</p>
-                <h4 style="margin-top: 1.5rem;">Key Functions of a Will:</h4>
-                <ul style="padding-left: 1.5rem; margin-top: 1rem;">
-                    <li style="margin-bottom: 0.8rem;"><strong>Asset Distribution:</strong> Specifically state who receives property, heirlooms, and financial accounts.</li>
-                    <li style="margin-bottom: 0.8rem;"><strong>Appoint an Executor:</strong> Name a trusted individual to handle the administrative tasks of closing your estate.</li>
-                    <li style="margin-bottom: 0.8rem;"><strong>Guardianship:</strong> The only place you can legally designate a guardian for minor children.</li>
+                <span class="section-subtitle" style="text-align: left; display: block; margin-bottom: 0.5rem;">The Foundation</span>
+                <h2 class="section-title left-title">Understanding Wills</h2>
+                <p class="aligned-text">A Last Will and Testament is the foundational document of any estate plan. It provides legally binding instructions regarding the distribution of your assets after you pass away. Without a will, the state intestacy laws dictate who receives your property, which may starkly contrast with your actual desires.</p>
+                <h4 style="margin-top: 2rem; color: var(--color-primary);">Key Functions of a Will:</h4>
+                <ul class="custom-list">
+                    <li><strong style="color: var(--color-primary);">Asset Distribution:</strong> Specifically state who receives property, heirlooms, and financial accounts.</li>
+                    <li><strong style="color: var(--color-primary);">Appoint an Executor:</strong> Name a trusted individual to handle the administrative tasks of closing your estate.</li>
+                    <li><strong style="color: var(--color-primary);">Guardianship:</strong> The only place you can legally designate a guardian for minor children.</li>
                 </ul>
-                <p style="margin-top: 1.5rem; font-style: italic;">*Note: A will must go through the public probate court process before assets can be distributed.</p>
+                <p class="aligned-text" style="font-style: italic; font-size: 0.95rem; margin-top: 1.5rem;">*Note: A will must go through the public probate court process before assets can be distributed.</p>
             </div>
             <div>
                 <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=800&q=80" alt="Will Document Signing">
@@ -118,15 +254,15 @@
                 <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80" alt="Trust Planning Meeting">
             </div>
             <div>
-                <span class="section-subtitle">Advanced Control</span>
-                <h2 class="section-title">Understanding Trusts</h2>
-                <p>While a will is essential, a Trust offers significant advantages, primarily the ability to avoid the lengthy and expensive probate process. A Revocable Living Trust is a legal entity you create to hold your assets while you are alive, managed by you (the Trustee), and passed to beneficiaries privately upon your death.</p>
-                <h4 style="margin-top: 1.5rem;">Why Choose a Trust?</h4>
-                <ul style="padding-left: 1.5rem; margin-top: 1rem;">
-                    <li style="margin-bottom: 0.8rem;"><strong>Probate Avoidance:</strong> Assets in a trust transfer directly to beneficiaries, saving months or years of court delays.</li>
-                    <li style="margin-bottom: 0.8rem;"><strong>Privacy:</strong> Unlike a will, a trust is a private document not available in public court records.</li>
-                    <li style="margin-bottom: 0.8rem;"><strong>Incapacity Protection:</strong> Allows a successor trustee to manage your finances seamlessly if you become incapacitated.</li>
-                    <li style="margin-bottom: 0.8rem;"><strong>Staggered Distribution:</strong> Prevent young beneficiaries from receiving large lump sums by dictating age-based distributions.</li>
+                <span class="section-subtitle" style="text-align: left; display: block; margin-bottom: 0.5rem;">Advanced Control</span>
+                <h2 class="section-title left-title">Understanding Trusts</h2>
+                <p class="aligned-text">While a will is essential, a Trust offers significant advantages, primarily the ability to avoid the lengthy and expensive probate process. A Revocable Living Trust is a legal entity you create to hold your assets while you are alive, managed by you (the Trustee), and passed to beneficiaries privately upon your death.</p>
+                <h4 style="margin-top: 2rem; color: var(--color-primary);">Why Choose a Trust?</h4>
+                <ul class="custom-list">
+                    <li><strong style="color: var(--color-primary);">Probate Avoidance:</strong> Assets in a trust transfer directly to beneficiaries, saving months or years of court delays.</li>
+                    <li><strong style="color: var(--color-primary);">Privacy:</strong> Unlike a will, a trust is a private document not available in public court records.</li>
+                    <li><strong style="color: var(--color-primary);">Incapacity Protection:</strong> Allows a successor trustee to manage your finances seamlessly if you become incapacitated.</li>
+                    <li><strong style="color: var(--color-primary);">Staggered Distribution:</strong> Prevent young beneficiaries from receiving large lump sums by dictating age-based distributions.</li>
                 </ul>
             </div>
         </div>
@@ -164,12 +300,12 @@
     <section class="section-padding" style="background-color: var(--color-white);">
         <div class="container reveal-up">
             <div class="text-center">
-                <span class="section-subtitle">Take Action</span>
+                <span class="section-subtitle" style="display: block; margin-bottom: 0.5rem;">Take Action</span>
                 <h2 class="section-title">Your Planning Checklist</h2>
                 <p style="max-width: 600px; margin: 0 auto 3rem;">Follow these crucial steps to begin organizing your estate securely.</p>
             </div>
             
-            <div style="max-width: 800px; margin: 0 auto;">
+            <div style="max-width: 800px; margin: 0 auto; perspective: 1200px;">
                 <div class="checklist-item">
                     <div class="checklist-icon"><i class="fas fa-check-circle"></i></div>
                     <div>
@@ -222,15 +358,15 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <div class="nav-logo mb-4"><i class="fas fa-balance-scale"></i> Legacy</div>
                     <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        
                     </div>
                 </div>
                 <div class="footer-col">
@@ -269,6 +405,8 @@
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
 
 
 

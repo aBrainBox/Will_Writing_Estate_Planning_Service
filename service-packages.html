@@ -1,15 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Service Packages - Legacy Estate Planning</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         .inner-hero {
-            padding: 150px 0 80px;
-            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1920&q=80') center/cover;
+            padding: 180px 0 100px;
+            background: var(--color-primary);
             color: #fff;
             text-align: center;
         }
@@ -80,16 +80,16 @@
                 </div>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="service-packages.html" class="nav-link active">Service Packages</a>
+
                 <a href="consultation.html" class="nav-link">Consultation</a>
                 <a href="resources.html" class="nav-link">Resources</a>
-                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+
                 <a href="faq.html" class="nav-link">FAQ</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
                 <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
@@ -147,42 +147,108 @@
         </div>
     </section>
 
-    <!-- 3. Family Package (4 Cards Layout) -->
+    <!-- 3. Family Package (Minimal List Layout) -->
     <section class="section-padding" style="background-color: var(--color-light-gray);">
-        <div class="container text-center reveal-up">
-            <div class="package-header">
+        <div class="container reveal-up">
+            <div class="package-header text-center">
                 <span class="section-subtitle" style="color: var(--color-accent);">Tier 2 (Most Popular)</span>
                 <h2 class="section-title">The Family Protection Package</h2>
                 <p style="max-width: 600px; margin: 0 auto;">Designed for homeowners and families seeking to avoid the probate process entirely.</p>
             </div>
             
-            <div class="grid-4 text-left">
-                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
-                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-home"></i></div>
-                    <h3 class="card-title">Revocable Living Trust</h3>
-                    <p class="card-body">A flexible trust that holds your home and major assets, ensuring they bypass probate upon death.</p>
-                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+            <style>
+                .minimal-list-container {
+                    border-top: 2px solid rgba(0,0,0,0.1);
+                    margin-top: 4rem;
+                    text-align: left;
+                }
+                [data-theme="dark"] .minimal-list-container {
+                    border-top: 2px solid rgba(255,255,255,0.1);
+                }
+                .minimal-list-item {
+                    display: flex;
+                    align-items: center;
+                    padding: 3rem 0;
+                    border-bottom: 2px solid rgba(0,0,0,0.1);
+                    transition: padding-left 0.3s ease, background 0.3s ease;
+                }
+                .minimal-list-item:hover {
+                    padding-left: 2rem;
+                    background: rgba(0,0,0,0.02);
+                }
+                [data-theme="dark"] .minimal-list-item {
+                    border-bottom: 2px solid rgba(255,255,255,0.1);
+                }
+                [data-theme="dark"] .minimal-list-item:hover {
+                    background: rgba(255,255,255,0.02);
+                }
+                .minimal-list-icon {
+                    flex: 0 0 100px;
+                    font-size: 2.5rem;
+                    color: var(--color-accent);
+                }
+                .minimal-list-title {
+                    flex: 1;
+                    font-size: 2rem;
+                    color: var(--color-primary);
+                    font-weight: 700;
+                    margin: 0;
+                }
+                [data-theme="dark"] .minimal-list-title {
+                    color: #fff;
+                }
+                .minimal-list-desc {
+                    flex: 2;
+                    font-size: 1.15rem;
+                    color: var(--color-text-light);
+                    line-height: 1.7;
+                    margin: 0;
+                    max-width: 600px;
+                }
+                @media (max-width: 900px) {
+                    .minimal-list-item {
+                        flex-direction: column;
+                        align-items: flex-start;
+                        gap: 1.5rem;
+                        padding: 2.5rem 0;
+                    }
+                    .minimal-list-icon {
+                        flex: 0 0 auto;
+                    }
+                    .minimal-list-item:hover {
+                        padding-left: 0;
+                    }
+                }
+            </style>
+
+            <div class="minimal-list-container">
+                <!-- Item 1 -->
+                <div class="minimal-list-item">
+                    <div class="minimal-list-icon"><i class="fas fa-home"></i></div>
+                    <h3 class="minimal-list-title">Revocable Living Trust</h3>
+                    <p class="minimal-list-desc">A flexible trust that holds your home and major assets, ensuring they bypass probate upon death.</p>
                 </div>
-                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
-                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-tint"></i></div>
-                    <h3 class="card-title">Pour-Over Will</h3>
-                    <p class="card-body">A specialized will that acts as a safety net, transferring any forgotten assets into your trust automatically.</p>
-                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                <!-- Item 2 -->
+                <div class="minimal-list-item">
+                    <div class="minimal-list-icon"><i class="fas fa-tint"></i></div>
+                    <h3 class="minimal-list-title">Pour-Over Will</h3>
+                    <p class="minimal-list-desc">A specialized will that acts as a safety net, transferring any forgotten assets into your trust automatically.</p>
                 </div>
-                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
-                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-file-signature"></i></div>
-                    <h3 class="card-title">Deed Transfers</h3>
-                    <p class="card-body">Preparation and recording of new deeds transferring your primary residence into the trust.</p>
-                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                <!-- Item 3 -->
+                <div class="minimal-list-item">
+                    <div class="minimal-list-icon"><i class="fas fa-file-signature"></i></div>
+                    <h3 class="minimal-list-title">Deed Transfers</h3>
+                    <p class="minimal-list-desc">Preparation and recording of new deeds transferring your primary residence into the trust.</p>
                 </div>
-                <div class="card card-3d-hover" style="border-top: 3px solid var(--color-accent);">
-                    <div class="card-icon" style="color: var(--color-accent);"><i class="fas fa-folder-plus"></i></div>
-                    <h3 class="card-title">Full Incapacity Kit</h3>
-                    <p class="card-body">Includes advanced healthcare directives, HIPAA releases, and broad financial powers of attorney.</p>
-                    <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
+                <!-- Item 4 -->
+                <div class="minimal-list-item">
+                    <div class="minimal-list-icon"><i class="fas fa-folder-plus"></i></div>
+                    <h3 class="minimal-list-title">Full Incapacity Kit</h3>
+                    <p class="minimal-list-desc">Includes advanced healthcare directives, HIPAA releases, and broad financial powers of attorney.</p>
                 </div>
             </div>
-            <div style="margin-top: 3rem;">
+
+            <div class="text-center" style="margin-top: 4rem;">
                 <a href="consultation.html" class="btn btn-accent">Select Family Package</a>
             </div>
         </div>
@@ -197,28 +263,28 @@
                 <p style="max-width: 600px; margin: 0 auto;">For high-net-worth individuals requiring advanced tax mitigation and creditor protection.</p>
             </div>
             
-            <div class="grid-4 text-left">
+            <div class="grid-4 text-center">
                 <div class="card" style="background: var(--gradient-primary); color: #fff;">
-                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-landmark"></i></div>
-                    <h3 class="card-title">Advanced Trust Design</h3>
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1); margin: 0 auto 1.5rem;"><i class="fas fa-landmark"></i></div>
+                    <h3 class="card-title" style="color: #fff;">Advanced Trust Design</h3>
                     <p class="card-body" style="color: rgba(255,255,255,0.8);">Custom drafting of multiple trust vehicles including A/B trusts, QTIPs, or irrevocable life insurance trusts.</p>
                     <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
                 </div>
                 <div class="card" style="background: var(--gradient-primary); color: #fff;">
-                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-chart-line"></i></div>
-                    <h3 class="card-title">Tax Mitigation Strategy</h3>
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1); margin: 0 auto 1.5rem;"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="card-title" style="color: #fff;">Tax Mitigation Strategy</h3>
                     <p class="card-body" style="color: rgba(255,255,255,0.8);">Proactive planning to legally reduce or eliminate estate taxes, generation-skipping taxes, and capital gains impacts.</p>
                     <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
                 </div>
                 <div class="card" style="background: var(--gradient-primary); color: #fff;">
-                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-building"></i></div>
-                    <h3 class="card-title">Business Succession</h3>
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1); margin: 0 auto 1.5rem;"><i class="fas fa-building"></i></div>
+                    <h3 class="card-title" style="color: #fff;">Business Succession</h3>
                     <p class="card-body" style="color: rgba(255,255,255,0.8);">Integration of LLCs, Family Limited Partnerships, and corporate structuring within the estate plan.</p>
                     <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
                 </div>
                 <div class="card" style="background: var(--gradient-primary); color: #fff;">
-                    <div class="card-icon" style="background: rgba(255,255,255,0.1);"><i class="fas fa-user-tie"></i></div>
-                    <h3 class="card-title">Annual Maintenance</h3>
+                    <div class="card-icon" style="background: rgba(255,255,255,0.1); margin: 0 auto 1.5rem;"><i class="fas fa-user-tie"></i></div>
+                    <h3 class="card-title" style="color: #fff;">Annual Maintenance</h3>
                     <p class="card-body" style="color: rgba(255,255,255,0.8);">Ongoing legal retention to adjust the plan yearly based on tax law changes and asset acquisitions.</p>
                     <div class="card-footer" style="padding-top:0; border:none; margin-top:0;"></div>
                 </div>
@@ -317,15 +383,15 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <div class="nav-logo mb-4"><i class="fas fa-balance-scale"></i> Legacy</div>
                     <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        
                     </div>
                 </div>
                 <div class="footer-col">
@@ -364,6 +430,8 @@
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
 
 
 

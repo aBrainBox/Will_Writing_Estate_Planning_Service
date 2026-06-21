@@ -67,11 +67,29 @@ document.addEventListener('DOMContentLoaded', () => {
             navMenu.classList.toggle('active');
         });
 
-        // Close menu when a link is clicked
-        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
-            hamburger.classList.remove('active');
-            navMenu.classList.remove('active');
-        }));
+        // Handle link clicks inside the mobile menu
+        document.querySelectorAll('.nav-link').forEach(n => {
+            n.addEventListener('click', (e) => {
+                const dropdown = n.closest('.dropdown');
+                if (dropdown) {
+                    // It's a dropdown toggle, don't close the menu
+                    e.preventDefault();
+                    dropdown.classList.toggle('active-dropdown');
+                } else {
+                    // Normal link, close the menu
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Also close the menu if a dropdown link (Home 1, Home 2) is clicked
+        document.querySelectorAll('.dropdown-content a').forEach(a => {
+            a.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
     }
 
     // 5. Scroll Reveal Animations (Intersection Observer)
@@ -120,4 +138,76 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
     });
+
+    // 7. Active Navigation Links
+    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+    
+    // Remove any hardcoded active classes
+    document.querySelectorAll('.nav-menu .active').forEach(el => {
+        el.classList.remove('active');
+    });
+
+    // Find and set active class based on current URL
+    document.querySelectorAll('.nav-menu a').forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && (href === currentPath || (currentPath === '' && href === 'index.html'))) {
+            link.classList.add('active');
+            
+            // Highlight parent if it's in a dropdown
+            const dropdown = link.closest('.dropdown');
+            if (dropdown) {
+                const parentLink = dropdown.querySelector('.nav-link');
+                if (parentLink) parentLink.classList.add('active');
+            }
+        }
+    });
+
+    // 8. Mobile Menu Actions Setup
+    const setupMobileActions = () => {
+        const navMenu = document.querySelector('.nav-menu');
+        const navActions = document.querySelector('.nav-actions');
+        
+        if (!document.querySelector('.mobile-actions-container') && navMenu && navActions) {
+            const container = document.createElement('div');
+            container.className = 'mobile-actions-container';
+            
+            // Create the top row for theme and rtl
+            const topRow = document.createElement('div');
+            topRow.className = 'mobile-actions-row';
+            
+            // Clone buttons
+            const themeBtnOriginal = document.getElementById('theme-toggle');
+            const rtlBtnOriginal = document.getElementById('rtl-toggle');
+            const loginBtnOriginal = document.querySelector('.nav-actions .btn-outline');
+
+            if(themeBtnOriginal) {
+                const themeBtn = themeBtnOriginal.cloneNode(true);
+                themeBtn.id = 'theme-toggle-mobile';
+                topRow.appendChild(themeBtn);
+                themeBtn.addEventListener('click', () => document.getElementById('theme-toggle').click());
+            }
+
+            if(rtlBtnOriginal) {
+                const rtlBtn = rtlBtnOriginal.cloneNode(true);
+                rtlBtn.id = 'rtl-toggle-mobile';
+                topRow.appendChild(rtlBtn);
+                rtlBtn.addEventListener('click', () => document.getElementById('rtl-toggle').click());
+            }
+
+            container.appendChild(topRow);
+
+            if(loginBtnOriginal) {
+                const loginBtn = loginBtnOriginal.cloneNode(true);
+                loginBtn.className = 'btn btn-primary'; 
+                loginBtn.style.marginTop = '1rem';
+                loginBtn.style.width = '100%';
+                loginBtn.style.textAlign = 'center';
+                container.appendChild(loginBtn);
+            }
+            
+            navMenu.appendChild(container);
+        }
+    };
+    setupMobileActions();
+
 });

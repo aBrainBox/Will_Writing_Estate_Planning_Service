@@ -1,15 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FAQ - Legacy Estate Planning</title>
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         .inner-hero {
-            padding: 150px 0 80px;
-            background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.7)), url('https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1920&q=80') center/cover;
+            padding: 180px 0 100px;
+            background: var(--color-primary);
             color: #fff;
             text-align: center;
         }
@@ -23,6 +23,7 @@
             margin-bottom: 1.5rem;
             border-bottom: 2px solid rgba(0,0,0,0.05);
             padding-bottom: 0.5rem;
+            text-align: center;
         }
         [data-theme="dark"] .faq-category-title { border-color: rgba(255,255,255,0.05); }
         
@@ -71,6 +72,141 @@
             padding: 0 1.5rem 1.5rem;
             color: var(--color-text-light);
         }
+        .faq-split-section {
+            background: linear-gradient(145deg, var(--color-primary), #020617);
+            border-radius: 24px;
+            padding: 4rem;
+            margin-top: 4rem;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+            color: #fff;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: center;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .faq-split-section::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0;
+            width: 300px; height: 300px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        @media (max-width: 900px) {
+            .faq-split-section { grid-template-columns: 1fr; padding: 2.5rem; gap: 2.5rem; }
+        }
+        .faq-split-header {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .faq-split-header .faq-category-title {
+            color: #fff;
+            border-bottom: none;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+            padding-bottom: 0;
+            text-align: center;
+        }
+        .faq-split-icon {
+            font-size: 3.5rem;
+            color: var(--color-accent);
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 10px 15px rgba(212, 175, 55, 0.2));
+        }
+        .faq-split-desc {
+            color: rgba(255,255,255,0.7);
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+        
+        .faq-image-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 5rem;
+        }
+        .faq-image-layout.reverse {
+            grid-template-columns: 1.5fr 1fr;
+        }
+        .faq-image-wrapper {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            height: 100%;
+        }
+        .faq-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .faq-image-layout .faq-section {
+            max-width: 100%;
+            margin: 0;
+        }
+        @media (max-width: 900px) {
+            .faq-image-layout, .faq-image-layout.reverse {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            .faq-image-wrapper { order: -1; height: 300px; }
+        }
+
+        .accordion-premium {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 16px;
+            margin-bottom: 1.2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            backdrop-filter: blur(10px);
+        }
+        .accordion-premium:hover {
+            transform: translateX(10px);
+            border-color: rgba(212, 175, 55, 0.3);
+            background: rgba(255,255,255,0.06);
+        }
+        .accordion-premium .accordion-header {
+            padding: 1.8rem;
+            color: #fff;
+            font-size: 1.15rem;
+            background: transparent;
+        }
+        .accordion-premium .accordion-header:hover {
+            color: var(--color-accent);
+        }
+        .accordion-premium .accordion-icon {
+            color: var(--color-accent);
+            background: rgba(212, 175, 55, 0.1);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 0.9rem;
+        }
+        .accordion-premium.active .accordion-icon {
+            background: var(--color-accent);
+            color: var(--color-primary);
+        }
+        .accordion-premium .accordion-content {
+            background: transparent;
+        }
+        [data-theme="dark"] .accordion-premium .accordion-content { background: transparent !important; }
+        .accordion-premium .accordion-body {
+            color: rgba(255,255,255,0.7);
+            padding: 0 1.8rem 1.8rem;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
     </style>
 </head>
 <body>
@@ -91,16 +227,16 @@
                 </div>
                 <a href="about.html" class="nav-link">About</a>
                 <a href="services.html" class="nav-link">Services</a>
-                <a href="service-packages.html" class="nav-link">Service Packages</a>
+
                 <a href="consultation.html" class="nav-link">Consultation</a>
                 <a href="resources.html" class="nav-link">Resources</a>
-                <a href="estate-planning-guide.html" class="nav-link">Estate Planning Guide</a>
+
                 <a href="faq.html" class="nav-link active">FAQ</a>
                 <a href="contact.html" class="nav-link">Contact</a>
             </div>
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;">RTL</button>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
                 <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
@@ -122,8 +258,12 @@
         <div class="container reveal-up">
             
             <!-- 2. General FAQ -->
-            <div class="faq-section">
-                <h2 class="faq-category-title"><i class="fas fa-info-circle mr-2"></i> General Estate Planning</h2>
+            <div class="faq-image-layout reveal-up">
+                <div class="faq-image-wrapper">
+                    <img src="assets/images/estate-planning-faq.png" alt="Estate Planning Documents">
+                </div>
+                <div class="faq-section">
+                    <h2 class="faq-category-title"><i class="fas fa-info-circle mr-2"></i> General Estate Planning</h2>
                 
                 <div class="accordion-item">
                     <div class="accordion-header">
@@ -160,11 +300,49 @@
                         </div>
                     </div>
                 </div>
-            </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What happens to my digital assets after I pass away?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Digital assets, including social media accounts, cryptocurrency, and online business accounts, must be explicitly addressed in your estate plan. You can grant specific individuals access to manage or delete these accounts.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Who should I choose as my power of attorney?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Your power of attorney should be someone highly trustworthy and financially responsible. It does not have to be a family member; many clients choose trusted advisors, CPAs, or corporate trustees.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Can my estate plan minimize the taxes my heirs will pay?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Yes. Through strategic gifting, charitable trusts, and proper structuring of life insurance policies, a comprehensive estate plan can significantly reduce or eliminate both federal and state estate taxes for your beneficiaries.
+                        </div>
+                    </div>
+                </div>
+                </div> <!-- End .faq-section -->
+            </div> <!-- End .faq-image-layout -->
 
             <!-- 3. Will Planning FAQ -->
-            <div class="faq-section">
-                <h2 class="faq-category-title"><i class="fas fa-file-signature mr-2"></i> Will & Testament</h2>
+            <div class="faq-image-layout reverse reveal-up">
+                <div class="faq-section">
+                    <h2 class="faq-category-title"><i class="fas fa-file-signature mr-2"></i> Will & Testament</h2>
                 
                 <div class="accordion-item">
                     <div class="accordion-header">
@@ -189,61 +367,219 @@
                         </div>
                     </div>
                 </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        What is the difference between a Will and a Living Will?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            A Will details how your property is distributed after you die. A Living Will (Advance Healthcare Directive) specifies your medical wishes regarding life support and treatments while you are still alive but unable to communicate.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Can a Will be changed after it is signed?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Yes, you can alter your Will at any time while you are legally competent. You can make minor changes through a legal codicil, or draft a completely new Will that revokes all previous versions.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        How does probate work with a Will?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Probate is the court-supervised process of validating your Will, paying off final debts, and distributing the remaining assets. Even with a valid Will, your estate must still go through probate, which can be public and time-consuming.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Who should I choose to be the executor of my Will?
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            Your executor should be organized, reliable, and capable of handling financial matters and court paperwork. They will be legally responsible for settling your estate, so it is crucial to choose someone willing to take on this duty.
+                        </div>
+                    </div>
+                </div>
+                </div> <!-- End .faq-section -->
+                <div class="faq-image-wrapper">
+                    <img src="assets/images/will-testament-faq.png" alt="Will and Testament Documents">
+                </div>
+            </div> <!-- End .faq-image-layout -->
+
+            <!-- 4. Trust Planning FAQ (Premium Split Layout) -->
+            <div class="faq-split-section reveal-up">
+                <div class="faq-split-header">
+                    <div class="faq-split-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h2 class="faq-category-title">Trust Planning</h2>
+                    <p class="faq-split-desc">Advanced strategies for avoiding the probate process, maximizing privacy, and fully protecting your family's legacy.</p>
+                </div>
+                <div class="faq-split-content">
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            What is the main difference between a Will and a Living Trust?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                A Will requires the public, time-consuming probate process to validate and distribute assets. A Revocable Living Trust entirely bypasses probate, allowing assets to transfer privately and immediately to beneficiaries upon your death.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Does a Living Trust protect my assets from creditors?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                No. A <em>Revocable</em> Living Trust does not provide creditor protection because you retain full control over the assets during your lifetime. To shield assets from creditors, you would need a properly structured <em>Irrevocable</em> Trust.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Who manages my trust after I pass away?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                When you create the trust, you designate a "Successor Trustee." This trusted individual or corporate entity will immediately step in to manage and distribute the trust assets according to your instructions, with no court involvement.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Can I change the terms of a Revocable Trust later?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Absolutely. As the creator (grantor) of a Revocable Living Trust, you have the full right to amend, modify, or completely dissolve the trust at any point during your lifetime as long as you have mental capacity.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            How do I put my assets into the trust?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                This process is called "funding" the trust. It involves formally changing the title or ownership of your real estate, bank accounts, and investments from your personal name to the name of the trust entity.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Is a trust beneficial if I only own one property?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Yes. Real estate is the most common asset that triggers the expensive probate process. Placing even a single primary residence into a trust ensures your heirs can inherit or sell it immediately without waiting for a judge's approval.
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <!-- 4. Trust Planning FAQ -->
-            <div class="faq-section">
-                <h2 class="faq-category-title"><i class="fas fa-shield-alt mr-2"></i> Trust Planning</h2>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        What is the main difference between a Will and a Living Trust?
-                        <i class="fas fa-chevron-down accordion-icon"></i>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            A Will requires the public, time-consuming probate process to validate and distribute assets. A Revocable Living Trust entirely bypasses probate, allowing assets to transfer privately and immediately to beneficiaries upon your death.
+            <!-- 5. Consultation FAQ (Premium Split Layout) -->
+            <div class="faq-split-section reveal-up">
+                <div class="faq-split-header">
+                    <div class="faq-split-icon"><i class="fas fa-calendar-check"></i></div>
+                    <h2 class="faq-category-title">Consultation Process</h2>
+                    <p class="faq-split-desc">What to expect when you schedule your initial strategy session with our expert legal team.</p>
+                </div>
+                <div class="faq-split-content">
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            How long does the initial consultation take?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                The initial strategy session typically lasts 45 to 60 minutes. We ensure we have enough time to thoroughly understand your family dynamics, assets, and goals before recommending a legal structure.
+                            </div>
                         </div>
                     </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        Does a Living Trust protect my assets from creditors?
-                        <i class="fas fa-chevron-down accordion-icon"></i>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            No. A <em>Revocable</em> Living Trust does not provide creditor protection because you retain full control over the assets during your lifetime. To shield assets from creditors, you would need an properly structured <em>Irrevocable</em> Trust.
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            What should I prepare before the meeting?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Once you book, we will send you a secure online intake form. Please complete it as thoroughly as possible. It asks for basic financial approximations, real estate addresses, and contact info for potential beneficiaries or executors.
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
-
-            <!-- 5. Consultation FAQ -->
-            <div class="faq-section">
-                <h2 class="faq-category-title"><i class="fas fa-calendar-check mr-2"></i> Our Consultation Process</h2>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        How long does the initial consultation take?
-                        <i class="fas fa-chevron-down accordion-icon"></i>
-                    </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            The initial strategy session typically lasts 45 to 60 minutes. We ensure we have enough time to thoroughly understand your family dynamics, assets, and goals before recommending a legal structure.
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Are my conversations during the consultation strictly confidential?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Yes, absolutely. Even during an initial consultation before you officially hire us, everything we discuss is protected by attorney-client privilege and will never be shared with outside parties.
+                            </div>
                         </div>
                     </div>
-                </div>
-                
-                <div class="accordion-item">
-                    <div class="accordion-header">
-                        What should I prepare before the meeting?
-                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Do I need to bring original documents to the initial meeting?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                For the first meeting, copies or digital scans of existing estate documents, deeds, or major financial statements are perfectly fine. We only need original documents later when officially funding trusts.
+                            </div>
+                        </div>
                     </div>
-                    <div class="accordion-content">
-                        <div class="accordion-body">
-                            Once you book, we will send you a secure online intake form. Please complete it as thoroughly as possible. It asks for basic financial approximations, real estate addresses, and contact info for potential beneficiaries or executors.
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Will I receive a price quote during the consultation?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Yes. Once we understand your family dynamics and assess what legal structures are necessary, we will provide a transparent, flat-fee quote for the entire process before you make any commitment.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item accordion-premium">
+                        <div class="accordion-header">
+                            Can the consultation be conducted virtually?
+                            <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Yes, we offer secure video conferencing via Zoom for clients who prefer the convenience of meeting from home. The strategy and value provided are identical to an in-office visit.
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -262,15 +598,15 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <div class="nav-logo mb-4" style="color: #fff;"><i class="fas fa-balance-scale"></i> Legacy</div>
+                    <div class="nav-logo mb-4"><i class="fas fa-balance-scale"></i> Legacy</div>
                     <p class="footer-text">Protecting your family's future through comprehensive, professional estate planning and legal advisory services.</p>
                     <div class="social-icons">
                         <a href="#"><i class="fab fa-facebook-f"></i></a>
                         <a href="#"><i class="fab fa-instagram"></i></a>
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
-                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        
                     </div>
                 </div>
                 <div class="footer-col">
@@ -309,6 +645,8 @@
     <script src="assets/js/main.js"></script>
 </body>
 </html>
+
+
 
 
 
