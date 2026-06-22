@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us - Legacy Estate Planning</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -22,14 +23,27 @@
         @media (max-width: 900px) {
             .contact-grid { grid-template-columns: 1fr; }
         }
-        @media (max-width: 768px) {
+        @media (min-width: 600px) and (max-width: 900px) {
+            .contact-cards-container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 1.5rem;
+            }
+            .contact-info-card {
+                flex-direction: column;
+                align-items: center !important;
+                text-align: center;
+                margin-bottom: 0;
+            }
+        }
+        @media (max-width: 599px) {
             .contact-info-card {
                 flex-direction: column;
                 align-items: center !important;
                 text-align: center;
                 margin: 0 auto 1.5rem !important;
                 max-width: 350px;
-                width: 100%;
+                width: calc(100% - 2rem);
             }
         }
         .contact-info-card {
@@ -103,6 +117,24 @@
             height: 400px;
             background: #e5e3df; /* Map placeholder background */
         }
+        .name-fields-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        @media (max-width: 768px) {
+            .name-fields-grid {
+                grid-template-columns: 1fr;
+            }
+            .submit-btn-container {
+                text-align: center;
+            }
+            .contact-form {
+                width: calc(100% - 2rem);
+                margin: 0 auto;
+                padding: 2rem 1.5rem;
+            }
+        }
     </style>
 </head>
 <body>
@@ -161,35 +193,37 @@
                         <p style="margin-bottom: 2rem;">Reach out to us directly through any of the channels below.</p>
                     </div>
                     
-                    <div class="contact-info-card">
-                        <div class="contact-icon"><img src="assets/images/icon-location.png" alt="Location Icon"></div>
-                        <div>
-                            <h4 style="margin-bottom: 0.5rem;">Main Office</h4>
-                            <p style="margin:0; color: var(--color-text-light);">100 Legal Plaza, Suite 400<br>New York, NY 10001</p>
+                    <div class="contact-cards-container">
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><img src="assets/images/icon-location.png" alt="Location Icon"></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Main Office</h4>
+                                <p style="margin:0; color: var(--color-text-light);">100 Legal Plaza, Suite 400<br>New York, NY 10001</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="contact-info-card">
-                        <div class="contact-icon"><img src="assets/images/icon-phone.png" alt="Phone Icon"></div>
-                        <div>
-                            <h4 style="margin-bottom: 0.5rem;">Phone</h4>
-                            <p style="margin:0; color: var(--color-text-light);">Toll Free: 1-800-LEGACY-NOW<br>Local: (555) 123-4567</p>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><img src="assets/images/icon-phone.png" alt="Phone Icon"></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Phone</h4>
+                                <p style="margin:0; color: var(--color-text-light);">Toll Free: 1-800-LEGACY-NOW<br>Local: (555) 123-4567</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="contact-info-card">
-                        <div class="contact-icon"><img src="assets/images/icon-email.png" alt="Email Icon"></div>
-                        <div>
-                            <h4 style="margin-bottom: 0.5rem;">Email Address</h4>
-                            <p style="margin:0; color: var(--color-text-light);">info@legacyplanning.com<br>support@legacyplanning.com</p>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><img src="assets/images/icon-email.png" alt="Email Icon"></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Email Address</h4>
+                                <p style="margin:0; color: var(--color-text-light);">info@legacyplanning.com<br>support@legacyplanning.com</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="contact-info-card">
-                        <div class="contact-icon"><img src="assets/images/icon-clock.png" alt="Clock Icon"></div>
-                        <div>
-                            <h4 style="margin-bottom: 0.5rem;">Business Hours</h4>
-                            <p style="margin:0; color: var(--color-text-light);">Monday - Friday: 9:00 AM - 6:00 PM<br>Weekend Consultations by Appt.</p>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><img src="assets/images/icon-clock.png" alt="Clock Icon"></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.5rem;">Business Hours</h4>
+                                <p style="margin:0; color: var(--color-text-light);">Monday - Friday: 9:00 AM - 6:00 PM<br>Weekend Consultations by Appt.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -199,7 +233,7 @@
                     <div class="contact-form">
                         <h2 class="mb-4" style="text-align: center;">Send Us a Message</h2>
                         <form action="#" method="POST">
-                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="name-fields-grid">
                                 <div class="form-group">
                                     <label>First Name</label>
                                     <input type="text" required>
@@ -221,7 +255,9 @@
                                 <label>Your Message</label>
                                 <textarea rows="5" required></textarea>
                             </div>
-                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                            <div class="submit-btn-container">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </div>
                         </form>
                     </div>
                 </div>
@@ -307,6 +343,7 @@
     </footer>
 
     <script src="assets/js/main.js"></script>
+    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
 </body>
 </html>
 

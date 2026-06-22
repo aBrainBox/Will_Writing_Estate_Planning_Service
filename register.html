@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register - Legacy Estate Planning</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -145,13 +146,37 @@
             .split-layout { flex-direction: column-reverse; }
             .split-right { display: none; }
         }
+        @media (max-width: 768px) {
+            .split-left {
+                flex-direction: column !important;
+            }
+            .theme-rtl-container {
+                position: static !important;
+                width: 100%;
+                max-width: 500px; /* same as auth-card max-width */
+                justify-content: flex-end;
+                margin-bottom: 1rem;
+                padding-right: 0 !important;
+            }
+            .social-buttons-container {
+                gap: 0.5rem !important;
+            }
+            .social-buttons-container .btn {
+                padding: 0.5rem !important;
+                font-size: 0.85rem !important;
+            }
+            .auth-links span {
+                white-space: nowrap !important;
+                font-size: 0.7rem !important;
+            }
+        }
     </style>
 </head>
 <body>
 
     <div class="split-layout">
         <div class="split-left relative reveal-left active" style="width: 100%; max-width: 100%; flex: 1;">
-            <div style="position: absolute; top: 2rem; right: 2rem; display: flex; gap: 1rem; align-items: center;">
+            <div class="theme-rtl-container" style="position: absolute; top: 1.5rem; right: 1.5rem; display: flex; gap: 1rem; align-items: center; z-index: 50;">
                 <button id="theme-toggle" class="icon-btn" style="color: var(--color-text-dark); background: transparent; border: none; font-size: 1.2rem; cursor: pointer;"><i class="fas fa-moon"></i></button>
                 <button id="rtl-toggle" class="icon-btn" style="color: var(--color-text-dark); background: transparent; border: none; font-size: 1.2rem; cursor: pointer;"><i class="fas fa-exchange-alt"></i></button>
             </div>
@@ -200,7 +225,7 @@
                         <div style="flex: 1; height: 1px; background: rgba(0,0,0,0.1);"></div>
                     </div>
                     
-                    <div style="display: flex; gap: 1rem;">
+                    <div class="social-buttons-container" style="display: flex; gap: 1rem;">
                         <button type="button" class="btn btn-outline" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 0.5rem; border-color: rgba(0,0,0,0.1); color: var(--color-text-dark); border-radius: 8px;">
                             <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" style="width: 20px; height: 20px;"> Google
                         </button>
@@ -220,6 +245,7 @@
     </div>
 
     <script src="assets/js/main.js"></script>
+    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
 </body>
 </html>
 

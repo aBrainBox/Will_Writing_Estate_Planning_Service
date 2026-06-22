@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - Legacy Estate Planning</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -66,6 +67,26 @@
             margin-top: 4rem;
         }
 
+        .attorney-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            object-position: top;
+        }
+        @media (min-width: 600px) and (max-width: 1024px) {
+            .philosophy-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .philosophy-grid .card-3d-hover:nth-child(3) {
+                grid-column: 1 / -1;
+                justify-self: center;
+                width: calc(50% - 1rem);
+                min-width: 280px;
+            }
+            .attorney-img {
+                height: 400px; /* Taller on tablet/small desktop to prevent head cropping */
+            }
+        }
         @media (max-width: 1024px) {
             .mission-vision-grid {
                 grid-template-columns: 1fr 1fr;
@@ -78,6 +99,8 @@
             .about-story-grid {
                 grid-template-columns: 1fr;
             }
+        }
+        @media (max-width: 599px) {
             .philosophy-grid {
                 grid-template-columns: 1fr;
             }
@@ -85,6 +108,9 @@
                 max-width: 350px;
                 width: 100%;
                 margin: 0 auto;
+            }
+            .attorney-img {
+                height: 300px;
             }
         }
     </style>
@@ -393,8 +419,8 @@
 
             <div class="grid-4 text-center">
                 <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
-                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&w=600&q=80"
-                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover; object-position: top;">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&w=600&q=80"
+                        alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
                         <h3 class="card-title" style="margin-bottom: 0.5rem;">James Harrison</h3>
                         <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Managing Partner</p>
@@ -415,7 +441,7 @@
 
                 <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&w=600&q=80"
-                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover; object-position: top;">
+                        alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
                         <h3 class="card-title" style="margin-bottom: 0.5rem;">Elena Rodriguez</h3>
                         <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Senior Probate Attorney
@@ -437,7 +463,7 @@
 
                 <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&w=600&q=80"
-                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover; object-position: top;">
+                        alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
                         <h3 class="card-title" style="margin-bottom: 0.5rem;">Marcus Chen</h3>
                         <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Asset Protection
@@ -459,7 +485,7 @@
 
                 <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&w=600&q=80"
-                        alt="Attorney" style="width: 100%; height: 250px; object-fit: cover; object-position: top;">
+                        alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
                         <h3 class="card-title" style="margin-bottom: 0.5rem;">David Thompson</h3>
                         <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Tax Strategy Counsel
@@ -575,7 +601,27 @@
                 .zigzag-row:hover .zigzag-title::after {
                     width: 100%;
                 }
-                @media (max-width: 768px) {
+                @media (min-width: 600px) and (max-width: 1024px) {
+                    .zigzag-container {
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        gap: 2rem;
+                    }
+                    .zigzag-row, .zigzag-row.reverse {
+                        flex-direction: column;
+                        text-align: center;
+                        gap: 1.5rem;
+                        padding: 2rem;
+                    }
+                    .zigzag-content, .zigzag-row.reverse .zigzag-content {
+                        text-align: center;
+                    }
+                    .zigzag-row.reverse .zigzag-title::after, .zigzag-title::after {
+                        left: 50%;
+                        transform: translateX(-50%);
+                    }
+                }
+                @media (max-width: 599px) {
                     .zigzag-row, .zigzag-row.reverse {
                         flex-direction: column;
                         text-align: center;
@@ -687,6 +733,7 @@
     </footer>
 
     <script src="assets/js/main.js"></script>
+    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
 </body>
 
 </html>
