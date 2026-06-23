@@ -147,6 +147,11 @@
                 padding: 1.5rem !important;
             }
         }
+
+        [data-theme="dark"] .card-title,
+        [data-theme="dark"] .card-body {
+            color: #ffffff !important;
+        }
     </style>
 </head>
 <body>
@@ -192,11 +197,11 @@
                 <span class="section-subtitle">Modern Estate Protection</span>
                 <h1 class="hero-title" style="color: var(--color-text-dark); margin-top: 1rem;">Designing Your Family's Financial Future</h1>
                 <p class="hero-subtitle" style="color: var(--color-text-light);">Moving beyond traditional wills. We architect comprehensive legacy plans using modern trust structures, tax mitigation strategies, and ironclad legal protections.</p>
-                <div class="hero-buttons">
+                <div class="hero-buttons" style="display: flex; align-items: center;">
                     <a href="consultation.html" class="btn btn-primary">Start Your Plan</a>
                     <div style="display: flex; align-items: center; gap: 1rem; margin-left: 1rem;">
-                        <div class="icon-btn" style="background: var(--color-white); color: var(--color-accent); font-size: 1.5rem;"><i class="fas fa-play-circle"></i></div>
-                        <span style="font-weight: 500;">How It Works</span>
+                        <div class="play-btn-custom"><i class="fas fa-play" style="margin-left: 3px;"></i></div>
+                        <span class="play-btn-text">How It Works</span>
                     </div>
                 </div>
             </div>
@@ -256,9 +261,9 @@
                 <h2 class="section-title" style="color: #fff;">Shield Your Wealth From Creditors & Probate</h2>
                 <p style="color: rgba(255,255,255,0.8); margin-bottom: 2rem;">Without proper protection, your life's work is vulnerable to lawsuits, creditors, and the public, expensive probate process. Our irrevocable trust structures create an impenetrable legal fortress around your assets.</p>
                 <ul style="margin-bottom: 2rem; padding-left: 1.5rem;">
-                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent mr-2"></i> Immediate protection against frivolous lawsuits</li>
-                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent mr-2"></i> Bypass public probate courts entirely</li>
-                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent mr-2"></i> Prevent wealth erosion from estate taxes</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent" style="margin-right: 0.75rem;"></i> Immediate protection against frivolous lawsuits</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent" style="margin-right: 0.75rem;"></i> Bypass public probate courts entirely</li>
+                    <li style="margin-bottom: 1rem;"><i class="fas fa-check text-accent" style="margin-right: 0.75rem;"></i> Prevent wealth erosion from estate taxes</li>
                 </ul>
                 <a href="service-packages.html" class="btn btn-accent" style="white-space: nowrap; text-align: center;">Explore Protection Strategies</a>
             </div>
@@ -347,8 +352,8 @@
             <div class="grid-4 text-left">
                 <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
                     <img src="assets/images/Do%20I%20need%20a%20Will%20if%20I%27m%20not%20wealthy.png" alt="Do I need a Will" style="width: 100%; height: 200px; object-fit: cover;">
-                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
-                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> Do I need a Will if I'm not wealthy?</h3>
+                    <div style="padding: 1rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 0.85rem; white-space: nowrap; color: var(--color-primary); letter-spacing: -0.2px;"><i class="fas fa-question-circle text-secondary mr-2"></i> Do I need a Will if I'm not wealthy?</h3>
                         <p class="card-body" style="flex-grow: 1;">Yes. A Will dictates guardianship of minor children and prevents state laws from deciding how your assets (even modest ones) are distributed.</p>
                         <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
                             <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
@@ -357,8 +362,8 @@
                 </div>
                 <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
                     <img src="assets/images/What%20is%20Probate.png" alt="What is Probate" style="width: 100%; height: 200px; object-fit: cover;">
-                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
-                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> What is Probate?</h3>
+                    <div style="padding: 1rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 0.85rem; white-space: nowrap; color: var(--color-primary); letter-spacing: -0.2px;"><i class="fas fa-question-circle text-secondary mr-2"></i> What is Probate?</h3>
                         <p class="card-body" style="flex-grow: 1;">Probate is the legal process of administering an estate. It can be lengthy, public, and costly. Proper planning can help bypass it.</p>
                         <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
                             <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
@@ -367,8 +372,8 @@
                 </div>
                 <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
                     <img src="assets/images/Will%20vs.%20Living%20Trust.png" alt="Will vs Living Trust" style="width: 100%; height: 200px; object-fit: cover;">
-                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
-                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> Will vs. Living Trust?</h3>
+                    <div style="padding: 1rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 0.85rem; white-space: nowrap; color: var(--color-primary); letter-spacing: -0.2px;"><i class="fas fa-question-circle text-secondary mr-2"></i> Will vs. Living Trust?</h3>
                         <p class="card-body" style="flex-grow: 1;">A Will goes into effect upon death and requires probate. A Living Trust takes effect immediately and typically avoids probate.</p>
                         <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
                             <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
@@ -377,8 +382,8 @@
                 </div>
                 <div class="card card-3d-hover" style="background: var(--color-light-gray); overflow: hidden; padding: 0; display: flex; flex-direction: column;">
                     <img src="assets/images/How%20often%20should%20I%20update.png" alt="How often should I update" style="width: 100%; height: 200px; object-fit: cover;">
-                    <div style="padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1;">
-                        <h3 class="card-title" style="font-size: 1.1rem; color: var(--color-primary);"><i class="fas fa-question-circle text-secondary mr-2"></i> How often should I update?</h3>
+                    <div style="padding: 1rem; display: flex; flex-direction: column; flex-grow: 1;">
+                        <h3 class="card-title" style="font-size: 0.85rem; white-space: nowrap; color: var(--color-primary); letter-spacing: -0.2px;"><i class="fas fa-question-circle text-secondary mr-2"></i> How often should I update?</h3>
                         <p class="card-body" style="flex-grow: 1;">We recommend reviewing your plan every 3-5 years, or after major life events like marriage, divorce, births, or significant purchases.</p>
                         <div class="card-footer" style="padding-top: 1rem; margin-top: 0; border: none; padding-bottom: 0;">
                             <a href="faq.html" class="btn btn-outline" style="width: 100%; padding: 0.5rem;">Read More</a>
@@ -397,7 +402,7 @@
     <section class="section-padding" style="background: var(--gradient-gold); color: var(--color-primary); text-align: center;">
         <div class="container reveal-up">
             <h2 class="hero-title" style="font-size: 2.5rem; margin-bottom: 1rem; color: var(--color-primary);">Protect What Matters Most</h2>
-            <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; font-weight: 500;">Don't leave your family's future to chance or the state. Take control today.</p>
+            <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; font-weight: 500; color: #ffffff;">Don't leave your family's future to chance or the state. Take control today.</p>
             <div class="card" style="max-width: 500px; margin: 0 auto; text-align: left; background: var(--color-white); padding: 2rem;">
                 <h3 class="mb-3 text-center">Request a Callback</h3>
                 <form>
