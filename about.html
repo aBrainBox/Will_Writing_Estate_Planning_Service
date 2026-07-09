@@ -57,7 +57,7 @@
             background-color: rgba(255, 255, 255, 0.9);
             border-radius: 50%;
             padding: 10px;
-            box-shadow: 0 0 15px rgba(255,255,255,0.1);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
         }
 
         .philosophy-grid {
@@ -73,42 +73,52 @@
             object-fit: cover;
             object-position: top;
         }
+
         @media (min-width: 600px) and (max-width: 1024px) {
             .philosophy-grid {
                 grid-template-columns: 1fr 1fr;
             }
+
             .philosophy-grid .card-3d-hover:nth-child(3) {
                 grid-column: 1 / -1;
                 justify-self: center;
                 width: calc(50% - 1rem);
                 min-width: 280px;
             }
+
             .attorney-img {
-                height: 400px; /* Taller on tablet/small desktop to prevent head cropping */
+                height: 400px;
+                /* Taller on tablet/small desktop to prevent head cropping */
             }
         }
+
         @media (max-width: 1024px) {
             .mission-vision-grid {
                 grid-template-columns: 1fr 1fr;
             }
         }
+
         @media (max-width: 768px) {
             .mission-vision-grid {
                 grid-template-columns: 1fr;
             }
+
             .about-story-grid {
                 grid-template-columns: 1fr;
             }
         }
+
         @media (max-width: 599px) {
             .philosophy-grid {
                 grid-template-columns: 1fr;
             }
+
             .philosophy-grid .card-3d-hover {
                 max-width: 350px;
                 width: 100%;
                 margin: 0 auto;
             }
+
             .attorney-img {
                 height: 300px;
             }
@@ -144,8 +154,9 @@
             </div>
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
-                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
-                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i
+                        class="fas fa-exchange-alt"></i></button>
+                <a href="login.html" class="btn btn-primary" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
                 </button>
@@ -193,6 +204,7 @@
                 flex-wrap: wrap;
                 gap: 4rem;
             }
+
             .modern-purpose-left {
                 flex: 1;
                 min-width: 300px;
@@ -204,33 +216,40 @@
                 flex-direction: column;
                 align-items: center;
             }
+
             .modern-purpose-right {
                 flex: 2;
                 min-width: 300px;
                 display: flex;
                 flex-direction: column;
             }
+
             .modern-purpose-item {
                 padding: 3rem 0;
-                border-top: 1px solid rgba(0,0,0,0.1);
+                border-top: 1px solid rgba(0, 0, 0, 0.1);
                 display: flex;
                 gap: 2.5rem;
                 align-items: flex-start;
                 transition: transform 0.3s ease, padding-left 0.3s ease;
             }
+
             .modern-purpose-item:hover {
                 transform: translateX(10px);
                 padding-left: 10px;
             }
+
             [data-theme="dark"] .modern-purpose-item {
-                border-top: 1px solid rgba(255,255,255,0.1);
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
             }
+
             .modern-purpose-item:last-child {
-                border-bottom: 1px solid rgba(0,0,0,0.1);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.1);
             }
+
             [data-theme="dark"] .modern-purpose-item:last-child {
-                border-bottom: 1px solid rgba(255,255,255,0.1);
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
             }
+
             .modern-purpose-icon {
                 width: 90px;
                 height: 90px;
@@ -242,41 +261,49 @@
                 justify-content: center;
                 padding: 18px;
             }
+
             [data-theme="dark"] .modern-purpose-icon {
                 background: var(--color-primary);
-                box-shadow: 0 0 15px rgba(255,255,255,0.05);
+                box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
             }
+
             .modern-purpose-icon img {
                 width: 100%;
                 height: 100%;
                 object-fit: contain;
                 mix-blend-mode: multiply;
             }
+
             [data-theme="dark"] .modern-purpose-icon img {
                 mix-blend-mode: normal;
                 filter: brightness(1.2);
             }
+
             .modern-purpose-content h3 {
                 font-size: 1.8rem;
                 margin-bottom: 1rem;
                 color: var(--color-primary);
             }
+
             .modern-purpose-content p {
                 font-size: 1.05rem;
                 line-height: 1.8;
                 color: var(--color-text-light);
                 margin: 0;
             }
+
             [data-theme="dark"] .modern-purpose-content h3,
             [data-theme="dark"] .modern-purpose-content p,
             [data-theme="dark"] .modern-purpose-left p {
                 color: #ffffff !important;
             }
+
             @media (max-width: 768px) {
                 .modern-purpose-grid {
                     flex-direction: column;
                     gap: 2rem;
                 }
+
                 .modern-purpose-left {
                     position: static;
                     width: 100%;
@@ -284,13 +311,16 @@
                     text-align: center;
                     align-items: center;
                 }
+
                 .modern-purpose-left .section-title {
                     font-size: 2.2rem !important;
                 }
+
                 .modern-purpose-right {
                     width: 100%;
                     min-width: 100%;
                 }
+
                 .modern-purpose-item {
                     flex-direction: column;
                     gap: 1.5rem;
@@ -298,6 +328,7 @@
                     text-align: center;
                     align-items: center;
                 }
+
                 .modern-purpose-item:hover {
                     transform: none;
                     padding-left: 0;
@@ -309,10 +340,13 @@
                 <!-- Left Sticky Sidebar -->
                 <div class="modern-purpose-left">
                     <span class="section-subtitle">Core Purpose</span>
-                    <h2 class="section-title" style="font-size: 3rem; line-height: 1.2; margin-bottom: 1rem;">Driving Forward with Purpose</h2>
-                    <p style="color: var(--color-text-light); font-size: 1.15rem; line-height: 1.8;">Our foundation is built on democratizing premium estate planning, guided by unwavering integrity, empathy, and innovation. We don't just draft documents; we architect your legacy.</p>
+                    <h2 class="section-title" style="font-size: 3rem; line-height: 1.2; margin-bottom: 1rem;">Driving
+                        Forward with Purpose</h2>
+                    <p style="color: var(--color-text-light); font-size: 1.15rem; line-height: 1.8;">Our foundation is
+                        built on democratizing premium estate planning, guided by unwavering integrity, empathy, and
+                        innovation. We don't just draft documents; we architect your legacy.</p>
                 </div>
-                
+
                 <!-- Right Content -->
                 <div class="modern-purpose-right">
                     <!-- Item 1 -->
@@ -322,7 +356,9 @@
                         </div>
                         <div class="modern-purpose-content">
                             <h3>Our Mission</h3>
-                            <p>To democratize access to premium estate planning, providing every family—regardless of their net worth—with the legal armor necessary to protect their assets, avoid probate, and ensure their final wishes are honored seamlessly.</p>
+                            <p>To democratize access to premium estate planning, providing every family—regardless of
+                                their net worth—with the legal armor necessary to protect their assets, avoid probate,
+                                and ensure their final wishes are honored seamlessly.</p>
                         </div>
                     </div>
 
@@ -333,7 +369,9 @@
                         </div>
                         <div class="modern-purpose-content">
                             <h3>Our Vision</h3>
-                            <p>To be the most trusted and innovative estate planning firm in the nation, leading the industry with empathetic counsel, impenetrable legal structures, and lifelong client relationships that span generations.</p>
+                            <p>To be the most trusted and innovative estate planning firm in the nation, leading the
+                                industry with empathetic counsel, impenetrable legal structures, and lifelong client
+                                relationships that span generations.</p>
                         </div>
                     </div>
 
@@ -344,7 +382,9 @@
                         </div>
                         <div class="modern-purpose-content">
                             <h3>Core Values</h3>
-                            <p>Integrity, empathy, and absolute confidentiality form the foundation of our practice. We treat every client's family legacy with the same uncompromising dedication and respect as our very own.</p>
+                            <p>Integrity, empathy, and absolute confidentiality form the foundation of our practice. We
+                                treat every client's family legacy with the same uncompromising dedication and respect
+                                as our very own.</p>
                         </div>
                     </div>
 
@@ -355,7 +395,9 @@
                         </div>
                         <div class="modern-purpose-content">
                             <h3>Our Promise</h3>
-                            <p>We stand by our work unconditionally. Our commitment is to provide transparent pricing, clear communication, and legally airtight documentation that performs exactly as intended when you need it most.</p>
+                            <p>We stand by our work unconditionally. Our commitment is to provide transparent pricing,
+                                clear communication, and legally airtight documentation that performs exactly as
+                                intended when you need it most.</p>
                         </div>
                     </div>
                 </div>
@@ -369,45 +411,56 @@
         <div class="container text-center reveal-up">
             <span class="section-subtitle" style="color: var(--color-accent);">Our Approach</span>
             <h2 class="section-title" style="color: #fff;">The Legacy Philosophy</h2>
-            <p style="max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; line-height: 1.8; color: rgba(255,255,255,0.85);">We
+            <p
+                style="max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; line-height: 1.8; color: rgba(255,255,255,0.85);">
+                We
                 believe that estate planning is not merely a transaction; it is an ongoing relationship. A document
                 drafted today may not serve you tomorrow. Our philosophy is rooted in proactive adaptability, ensuring
                 your legal structures evolve alongside your life events, financial growth, and changing legislation.</p>
-            
+
             <div class="philosophy-grid">
-                <div class="card-3d-hover" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                <div class="card-3d-hover"
+                    style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
                     <div style="transform: translateZ(40px); transition: transform 0.6s ease; margin-bottom: 1.5rem;">
-                        <div style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
+                        <div
+                            style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
                             <i class="fas fa-handshake" style="font-size: 2.5rem; color: var(--color-accent);"></i>
                         </div>
                     </div>
                     <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
                         <h4 style="font-size: 1.4rem; color: #fff; margin-bottom: 0.8rem;">Empathetic Counsel</h4>
-                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">We listen first, plan second. Understanding your family dynamic is our priority.</p>
+                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">We listen first,
+                            plan second. Understanding your family dynamic is our priority.</p>
                     </div>
                 </div>
 
-                <div class="card-3d-hover" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                <div class="card-3d-hover"
+                    style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
                     <div style="transform: translateZ(40px); transition: transform 0.6s ease; margin-bottom: 1.5rem;">
-                        <div style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
+                        <div
+                            style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
                             <i class="fas fa-shield-alt" style="font-size: 2.5rem; color: var(--color-accent);"></i>
                         </div>
                     </div>
                     <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
                         <h4 style="font-size: 1.4rem; color: #fff; margin-bottom: 0.8rem;">Ironclad Protection</h4>
-                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">Legally airtight documentation that stands up to the strictest judicial scrutiny.</p>
+                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">Legally airtight
+                            documentation that stands up to the strictest judicial scrutiny.</p>
                     </div>
                 </div>
 
-                <div class="card-3d-hover" style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                <div class="card-3d-hover"
+                    style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 20px; padding: 3rem 2rem; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
                     <div style="transform: translateZ(40px); transition: transform 0.6s ease; margin-bottom: 1.5rem;">
-                        <div style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
+                        <div
+                            style="width: 80px; height: 80px; margin: 0 auto; background: rgba(255,255,255,0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.2);">
                             <i class="fas fa-sync" style="font-size: 2.5rem; color: var(--color-accent);"></i>
                         </div>
                     </div>
                     <div style="transform: translateZ(25px); transition: transform 0.6s ease;">
                         <h4 style="font-size: 1.4rem; color: #fff; margin-bottom: 0.8rem;">Lifelong Partnership</h4>
-                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">Continuously adapting and updating your plans as your life evolves.</p>
+                        <p style="font-size: 1rem; color: rgba(255,255,255,0.7); line-height: 1.6;">Continuously
+                            adapting and updating your plans as your life evolves.</p>
                     </div>
                 </div>
             </div>
@@ -423,7 +476,8 @@
                 committed to your family's security.</p>
 
             <div class="grid-4 text-center">
-                <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
+                <div class="card card-3d-hover"
+                    style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&w=600&q=80"
                         alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
@@ -431,20 +485,22 @@
                         <p class="text-secondary" style="font-weight: 500; margin-bottom: 1rem;">Managing Partner</p>
                         <p class="card-body" style="font-size: 0.9rem;">20+ years of expertise in complex trust
                             structures and high-net-worth estate preservation.</p>
-                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
+                        <div class="card-footer"
+                            style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
                             <div class="social-icons" style="justify-content: center; width: 100%;">
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fab fa-linkedin-in"></i></a>
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fas fa-envelope"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
+                <div class="card card-3d-hover"
+                    style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&w=600&q=80"
                         alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
@@ -453,20 +509,22 @@
                         </p>
                         <p class="card-body" style="font-size: 0.9rem;">Specializes in navigating complex probate
                             litigation and seamless estate administration.</p>
-                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
+                        <div class="card-footer"
+                            style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
                             <div class="social-icons" style="justify-content: center; width: 100%;">
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fab fa-linkedin-in"></i></a>
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fas fa-envelope"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
+                <div class="card card-3d-hover"
+                    style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&w=600&q=80"
                         alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
@@ -475,20 +533,22 @@
                             Specialist</p>
                         <p class="card-body" style="font-size: 0.9rem;">Expert in designing irrevocable trusts that
                             shield family wealth from creditors and lawsuits.</p>
-                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
+                        <div class="card-footer"
+                            style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
                             <div class="social-icons" style="justify-content: center; width: 100%;">
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fab fa-linkedin-in"></i></a>
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fas fa-envelope"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="card card-3d-hover" style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
+                <div class="card card-3d-hover"
+                    style="padding: 0; overflow: hidden; display: flex; flex-direction: column; height: 100%;">
                     <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&w=600&q=80"
                         alt="Attorney" class="attorney-img">
                     <div style="padding: 1.5rem; display: flex; flex-direction: column; flex: 1;">
@@ -497,13 +557,14 @@
                         </p>
                         <p class="card-body" style="font-size: 0.9rem;">Dedicated to minimizing estate taxes through
                             advanced charitable and generation-skipping trusts.</p>
-                        <div class="card-footer" style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
+                        <div class="card-footer"
+                            style="padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.1); margin-top: auto;">
                             <div class="social-icons" style="justify-content: center; width: 100%;">
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fab fa-linkedin-in"></i></a>
                                 <a href="#"
-                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-primary);"><i
+                                    style="width: 30px; height: 30px; background: var(--color-light-gray); color: var(--color-text-dark);"><i
                                         class="fas fa-envelope"></i></a>
                             </div>
                         </div>
@@ -529,65 +590,78 @@
                     flex-direction: column;
                     gap: 5rem;
                 }
+
                 .zigzag-row {
                     display: flex;
                     align-items: center;
                     gap: 5rem;
                     opacity: 0.9;
                     transition: all 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
-                    border: 1px solid rgba(0,0,0,0.1);
+                    border: 1px solid rgba(0, 0, 0, 0.1);
                     border-radius: 20px;
                     padding: 3rem;
                     background: var(--color-white);
-                    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+                    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
                 }
+
                 [data-theme="dark"] .zigzag-row {
-                    border-color: rgba(255,255,255,0.1);
+                    border-color: rgba(255, 255, 255, 0.1);
                     background: var(--glass-bg);
                 }
+
                 .zigzag-row:hover {
                     opacity: 1;
                     transform: scale(1.02);
-                    box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+                    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
                 }
+
                 .zigzag-row.reverse {
                     flex-direction: row-reverse;
                 }
+
                 .zigzag-icon-container {
                     flex: 1;
                     text-align: center;
                     transform: perspective(1000px) rotateY(15deg) translateZ(0);
                     transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
                 }
+
                 .zigzag-row.reverse .zigzag-icon-container {
                     transform: perspective(1000px) rotateY(-15deg) translateZ(0);
                 }
+
                 .zigzag-row:hover .zigzag-icon-container {
                     transform: perspective(1000px) rotateY(0deg) translateZ(60px);
                 }
+
                 .zigzag-icon {
                     font-size: 6rem;
-                    text-shadow: 0 15px 30px rgba(0,0,0,0.1);
+                    text-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
                     background: -webkit-linear-gradient(45deg, var(--color-secondary), var(--color-accent));
                     -webkit-background-clip: text;
                     -webkit-text-fill-color: transparent;
                 }
+
                 [data-theme="dark"] .zigzag-icon {
-                    text-shadow: 0 15px 30px rgba(255,255,255,0.05);
+                    text-shadow: 0 15px 30px rgba(255, 255, 255, 0.05);
                 }
+
                 .zigzag-content {
                     flex: 1.5;
                     text-align: left;
                 }
+
                 .zigzag-row.reverse .zigzag-content {
                     text-align: right;
                 }
+
                 .zigzag-title {
                     font-size: 2.2rem;
                     margin-bottom: 1rem;
                     position: relative;
                     display: inline-block;
                 }
+
                 .zigzag-title::after {
                     content: '';
                     position: absolute;
@@ -599,87 +673,112 @@
                     transition: width 0.5s ease;
                     border-radius: 2px;
                 }
+
                 .zigzag-row.reverse .zigzag-title::after {
                     left: auto;
                     right: 0;
                 }
+
                 .zigzag-row:hover .zigzag-title::after {
                     width: 100%;
                 }
+
                 @media (min-width: 600px) and (max-width: 1024px) {
                     .zigzag-container {
                         display: grid;
                         grid-template-columns: 1fr 1fr;
                         gap: 2rem;
                     }
-                    .zigzag-row, .zigzag-row.reverse {
+
+                    .zigzag-row,
+                    .zigzag-row.reverse {
                         flex-direction: column;
                         text-align: center;
                         gap: 1.5rem;
                         padding: 2rem;
                     }
-                    .zigzag-content, .zigzag-row.reverse .zigzag-content {
+
+                    .zigzag-content,
+                    .zigzag-row.reverse .zigzag-content {
                         text-align: center;
                     }
-                    .zigzag-row.reverse .zigzag-title::after, .zigzag-title::after {
+
+                    .zigzag-row.reverse .zigzag-title::after,
+                    .zigzag-title::after {
                         left: 50%;
                         transform: translateX(-50%);
                     }
                 }
+
                 @media (max-width: 599px) {
-                    .zigzag-row, .zigzag-row.reverse {
+
+                    .zigzag-row,
+                    .zigzag-row.reverse {
                         flex-direction: column;
                         text-align: center;
                         gap: 2rem;
                     }
-                    .zigzag-content, .zigzag-row.reverse .zigzag-content {
+
+                    .zigzag-content,
+                    .zigzag-row.reverse .zigzag-content {
                         text-align: center;
                     }
-                    .zigzag-row.reverse .zigzag-title::after, .zigzag-title::after {
+
+                    .zigzag-row.reverse .zigzag-title::after,
+                    .zigzag-title::after {
                         left: 50%;
                         transform: translateX(-50%);
                     }
                 }
             </style>
-            
+
             <div class="zigzag-container">
                 <div class="zigzag-row">
                     <div class="zigzag-icon-container">
-                        <i class="fas fa-user-shield zigzag-icon"></i>
+                        <img src="assets/images/fiduciary_duty_icon.png" alt="Fiduciary Duty"
+                            style="max-width: 140px; height: auto; mix-blend-mode: multiply;">
                     </div>
                     <div class="zigzag-content">
                         <h3 class="zigzag-title">Fiduciary Duty</h3>
-                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">We are legally and morally bound to act entirely in your best interest, guaranteeing unbiased, protective legal advice.</p>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">We are legally
+                            and morally bound to act entirely in your best interest, guaranteeing unbiased, protective
+                            legal advice.</p>
                     </div>
                 </div>
 
                 <div class="zigzag-row reverse">
                     <div class="zigzag-icon-container">
-                        <i class="fas fa-award zigzag-icon"></i>
+                        <img src="assets/images/award_winning_icon.png" alt="Award-Winning Team" style="max-width: 140px; height: auto; mix-blend-mode: multiply; margin-left: auto; margin-right: 0;">
                     </div>
                     <div class="zigzag-content">
                         <h3 class="zigzag-title">Award-Winning Team</h3>
-                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">Our attorneys consistently receive top industry ratings and recognition for excellence in trust and estate law.</p>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">Our attorneys
+                            consistently receive top industry ratings and recognition for excellence in trust and estate
+                            law.</p>
                     </div>
                 </div>
 
                 <div class="zigzag-row">
                     <div class="zigzag-icon-container">
-                        <i class="fas fa-lock zigzag-icon"></i>
+                        <img src="assets/images/confidentiality_icon.png" alt="Strict Confidentiality"
+                            style="max-width: 140px; height: auto; mix-blend-mode: multiply;">
                     </div>
                     <div class="zigzag-content">
                         <h3 class="zigzag-title">Strict Confidentiality</h3>
-                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">Your family dynamics and financial details are protected by attorney-client privilege and bank-level data encryption.</p>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">Your family
+                            dynamics and financial details are protected by attorney-client privilege and bank-level
+                            data encryption.</p>
                     </div>
                 </div>
 
                 <div class="zigzag-row reverse">
                     <div class="zigzag-icon-container">
-                        <i class="fas fa-hands-helping zigzag-icon"></i>
+                        <img src="assets/images/transparent_pricing_icon.png" alt="Transparent Pricing" style="max-width: 140px; height: auto; mix-blend-mode: multiply; margin-left: auto; margin-right: 0;">
                     </div>
                     <div class="zigzag-content">
                         <h3 class="zigzag-title">Transparent Pricing</h3>
-                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">We provide flat-fee structures for all planning packages so you know the exact cost upfront.</p>
+                        <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-text-light);">We provide
+                            flat-fee structures for all planning packages so you know the exact cost upfront.</p>
                     </div>
                 </div>
             </div>
@@ -700,7 +799,7 @@
                         <a href="#"><i class="fab fa-linkedin-in"></i></a>
                         <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                         <a href="#"><i class="fab fa-youtube"></i></a>
-                        
+
                     </div>
                 </div>
                 <div class="footer-col">
@@ -738,8 +837,8 @@
     </footer>
 
     <script src="assets/js/main.js"></script>
-    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top"><i
+            class="fas fa-arrow-up"></i></button>
 </body>
 
 </html>
-

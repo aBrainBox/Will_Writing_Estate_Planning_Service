@@ -250,6 +250,15 @@ html[dir="rtl"] .section-title::after {
   background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary) 100%);
 }
 
+[data-theme="dark"] .btn-primary {
+  background: var(--color-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .btn-primary:hover {
+  background: linear-gradient(135deg, #60A5FA 0%, var(--color-secondary) 100%);
+}
+
 .btn-accent {
   background: var(--gradient-gold);
   color: var(--color-primary) !important;

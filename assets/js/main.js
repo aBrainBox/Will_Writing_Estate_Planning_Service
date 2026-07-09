@@ -178,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Clone buttons
             const themeBtnOriginal = document.getElementById('theme-toggle');
             const rtlBtnOriginal = document.getElementById('rtl-toggle');
-            const loginBtnOriginal = document.querySelector('.nav-actions .btn-outline');
+            const loginBtnOriginal = document.querySelector('.nav-actions a.btn');
 
             if(themeBtnOriginal) {
                 const themeBtn = themeBtnOriginal.cloneNode(true);

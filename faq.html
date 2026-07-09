@@ -208,6 +208,53 @@
             font-size: 1.05rem;
             line-height: 1.7;
         }
+        
+        /* FAQ Tabs */
+        .faq-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        .faq-tab-btn {
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            background: var(--color-white);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            color: var(--color-text-dark);
+            font-size: 1.05rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+        }
+        [data-theme="dark"] .faq-tab-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+        .faq-tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+        }
+        .faq-tab-btn.active {
+            background: var(--color-primary);
+            color: #fff;
+            border-color: var(--color-primary);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+        }
+        .faq-tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease forwards;
+        }
+        .faq-tab-content.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
     </style>
 </head>
 <body>
@@ -238,7 +285,7 @@
             <div class="nav-actions">
                 <button id="theme-toggle" class="icon-btn"><i class="fas fa-moon"></i></button>
                 <button id="rtl-toggle" class="icon-btn" style="font-size: 0.9rem; font-weight: 600;"><i class="fas fa-exchange-alt"></i></button>
-                <a href="login.html" class="btn btn-outline" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
+                <a href="login.html" class="btn btn-primary" style="min-height: 40px; padding: 0.5rem 1.5rem;">Login</a>
                 <button class="hamburger">
                     <span></span><span></span><span></span>
                 </button>
@@ -258,7 +305,15 @@
     <section class="section-padding" style="background-color: var(--color-light-gray);">
         <div class="container reveal-up">
             
+            <div class="faq-tabs reveal-up">
+                <button class="faq-tab-btn active" data-target="tab-general">General Estate Planning</button>
+                <button class="faq-tab-btn" data-target="tab-will">Will & Testament</button>
+                <button class="faq-tab-btn" data-target="tab-trust">Trust Planning</button>
+                <button class="faq-tab-btn" data-target="tab-consultation">Consultation Process</button>
+            </div>
+
             <!-- 2. General FAQ -->
+            <div class="faq-tab-content active" id="tab-general">
             <div class="faq-image-layout reveal-up">
                 <div class="faq-image-wrapper">
                     <img src="assets/images/estate-planning-faq.png" alt="Estate Planning Documents">
@@ -339,8 +394,10 @@
                 </div>
                 </div> <!-- End .faq-section -->
             </div> <!-- End .faq-image-layout -->
+            </div> <!-- End tab-general -->
 
             <!-- 3. Will Planning FAQ -->
+            <div class="faq-tab-content" id="tab-will">
             <div class="faq-image-layout reverse reveal-up">
                 <div class="faq-section">
                     <h2 class="faq-category-title"><i class="fas fa-file-signature mr-2"></i> Will & Testament</h2>
@@ -421,8 +478,10 @@
                     <img src="assets/images/will-testament-faq.png" alt="Will and Testament Documents">
                 </div>
             </div> <!-- End .faq-image-layout -->
+            </div> <!-- End tab-will -->
 
             <!-- 4. Trust Planning FAQ (Premium Split Layout) -->
+            <div class="faq-tab-content" id="tab-trust">
             <div class="faq-split-section reveal-up">
                 <div class="faq-split-header">
                     <div class="faq-split-icon"><i class="fas fa-shield-alt"></i></div>
@@ -503,8 +562,10 @@
                     </div>
                 </div>
             </div>
+            </div> <!-- End tab-trust -->
 
             <!-- 5. Consultation FAQ (Premium Split Layout) -->
+            <div class="faq-tab-content" id="tab-consultation">
             <div class="faq-split-section reveal-up">
                 <div class="faq-split-header">
                     <div class="faq-split-icon"><i class="fas fa-calendar-check"></i></div>
@@ -585,9 +646,10 @@
                     </div>
                 </div>
             </div>
+            </div> <!-- End tab-consultation -->
             
-            <div class="text-center mt-5">
-                <h3 class="mb-3">Still have questions?</h3>
+            <div class="text-center" style="margin-top: 4rem;">
+                <h3 style="margin-bottom: 1.5rem;">Still have questions?</h3>
                 <a href="contact.html" class="btn btn-primary">Contact Our Team</a>
             </div>
 
@@ -643,12 +705,26 @@
         </div>
     </footer>
 
+    <!-- JavaScript -->
     <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabBtns = document.querySelectorAll('.faq-tab-btn');
+            const tabContents = document.querySelectorAll('.faq-tab-content');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+
+                    btn.classList.add('active');
+                    const targetId = btn.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        });
+    </script>
     <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
 </body>
-</html>
-
-
-
 
 
